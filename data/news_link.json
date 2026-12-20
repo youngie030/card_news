@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:01:25+09:00",
+  "generated_at": "2026-12-20T19:37:22+09:00",
   "keywords": [
     "생성형 AI",
     "반도체",
@@ -9,6 +9,1077 @@
   ],
   "count": 300,
   "items": [
+    {
+      "id": "6c27d637b959de004704198c10b12bb0cb46fcce",
+      "title": "자사주 매입 규제 풀었지만 ‘시큰둥’...기업 85%는 ‘그대로’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTT2d1VG9WNVJqb05yaWIwNWhqMVpHQjJYa2FoWm9rWkpwU1dsYktfZFJ0b1NfNzdtWUk5WlNKckhQZ1JkQWdIY0pXS2xBTm1FcmR6SnhDeW5naVk?oc=5",
+      "source": "에너지경제신문",
+      "published_at": "2026-12-20T19:16:00+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "6ffed483023fedc594db60d01f18f0c6d05efd24",
+      "title": "경기도 지원받은 시스템반도체 기업들, 매출 성장에 글로벌 시장 진출 성과",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fSW1aV3pQLXlWTklZcndIRHdmNWcwN0ZLQndBQXdvUktNWF9DQnF5REtvXy1CZkFpUWxkNWlwU0FyWmJxS0RQamFYdWlockJ5Y1dTallNNW9XNGVNVE9WVTlLM3Qzcktk?oc=5",
+      "source": "뉴스피크",
+      "published_at": "2026-12-20T18:53:50+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "36762fae3d02511dfa976324180e18a6397dbebd",
+      "title": "연말 주식시장 '테스트'.",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMHR4eThyUU5fanBRcVZjNWtEOFlRcWJfcnBYNGR2RkFFQmVGM3BXZjY3cENiZ05BM0tnajhrbWpMcEhRbDZEWDlKS2xXNWlncXFJXzB3d19NeDBDVUlMVGplcHV5aGdEWlFN?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T18:51:48+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "ebe28334f638c0abed412ebee2d89618e2441e28",
+      "title": "고위당정, 반도체 국민배당·정년연장·공공기관 이전 논의",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ndTJrTVV2YXNYTGtya3BpS0RxLVNTelhRYW1iZmxMeHF1Z1VFaTRCbVVkeE1WdDFaUnNfSmNQQmQwRi1xMWI4cU1ZM3BRZw?oc=5",
+      "source": "전자신문",
+      "published_at": "2026-12-20T18:36:11+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "5f6b1ba9b6da95b182106fe541221525f8685812",
+      "title": "충북 반도체 클러스터 지정 `의기투합'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTT2JEM3FzNXlIb0pBQjc1c2xVcXVGQ2VuZUx6UEVyUTVRZVJ1bVdjZDBNNUpIaGpiS2J0bXZ4b2hpYWRXUWhFd0FhRlh5cm1aSmUzeFp0UzV3S09OZVljakRCdmtCcmxD?oc=5",
+      "source": "충청타임즈",
+      "published_at": "2026-12-20T18:34:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "dad293781064b25cf225a74c9a9b53a84bb46b9d",
+      "title": "영남이공대, 직업계고 24명 ‘반도체 실무인재’ 양성",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MbEVEMjBRMlpWdHFleThwMUdHNV90SzhwbDY0aDV5azh2SENzMUthd3RGaVA0UjVnSVBJcGduT3kxWnVXZ2xYdXBKT1JqNkhlcVhxVEJ2Y1VpaHhTRXh1YThocEo4MnJKZnc2dQ?oc=5",
+      "source": "공뉴스",
+      "published_at": "2026-12-20T18:21:36+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "16a88aabd383787223340dabb2db1ba45c94003f",
+      "title": "해운·스타트업에 1000억 해양수도권 지원 펀드 ‘돛’",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85cGdGck1vdkxwOUhoMk9VOVdwaTNmUERfTHNTcW9BMGx5N05qd0YyNVE0Rl83SjBJa1B5czFsX0QtN0FGZ2QzR3djTnQ0OF9BMUpRQ1EwVDBwT1hYWlBiM3FSN2wyV1pwOEdEVTdZU3FrUzE5?oc=5",
+      "source": "부산일보",
+      "published_at": "2026-12-20T18:16:20+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "9a6facf6b5cbee7f09bf783c4782411d5c8b8833",
+      "title": "외국인, 지난달 국내 주식 20조원 순매도…석 달째 ‘팔자’",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IQzFCdjNqMjNTc0pwdGdRbkg2anZaZE5ubkdLZTEyR1FBZjNZVXo3Z0EwVjE0NHF1S0MtcXBIcVZTUExYTGRsWVhYdGRUTXdrTFNmSUJ0WTd6MnViem5qTzRoVQ?oc=5",
+      "source": "쿠키뉴스",
+      "published_at": "2026-12-20T18:05:33+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "3fc87e4c6964644e76d313aca58031d59134c9e2",
+      "title": "김민석 \"'반도체 초과세수'로 특단의 민생 대책을\"",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qN2VwS1N3aTBBR1NlMGdEOUpIQ002dHhtTDZiLVBtR2ZmSWdZRXR3YTBUdV8zOGZMTDJzT1lYMnpzZFZxeklqUTFDUQ?oc=5",
+      "source": "아이뉴스24",
+      "published_at": "2026-12-20T18:05:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "28e1b5dc934809f747bf7c37a479f7ff6f07e757",
+      "title": "진주 스타트업 4개사, 4억원 투자유치 성과",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aS0s3SWVWcXRhZDhRUzBoZUVXanhJWmRTamd5aGU1aGtOY3BPYU03Z1lTb2FhSFVxeWtweC16S2FFa2Q2RXdwQjZ1TGU5bEkxNXE4d1A0OVprUnVOd3prV202d3NSbF9TRlBB?oc=5",
+      "source": "경남일보",
+      "published_at": "2026-12-20T18:01:38+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "2b3ff5633c84405cab84eb303a297a3cbc7bd8f7",
+      "title": "AI 광통신 ETF 강세…반도체·CPU도 '들썩'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14TzZnZGlhaVYtRHJvYzY1OEw4ZkpBR3g4YU9OLXZwaVV0VFJOeXNzTWZCVUF3RUNHZi1iYjlETXZ5SGY3MjZLVkZxdk81VGlrakt4RUtETmlDZw?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T18:01:22+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "682fffc73f4dbba80ce8feffc52b7cd36858cd87",
+      "title": "이지스퍼블리싱, 업무 활용법 담은 '클로드로 일하는 법' 출간",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3VlZEdXdnbk0wc1dyQXNGQTByMUY0MU84SkM3eGNMLXRCbVBLV2tNeHVLd1lrYW0zZDZnczhtSTRDekNVX1dyTWZzOFhSV3V1bW8wSC1LQWZzMUlZWmJVVkFpY3M?oc=5",
+      "source": "매일일보",
+      "published_at": "2026-12-20T18:01:05+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "70e24853a7b3b746a6dbb28d70f420a76d7f2926",
+      "title": "아델앤코콘텐츠랩, AI로 공공정책을 디자인하다…한국소비자원 홍보영상 440만 조회 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZS00R0pxRDlxLUR6YzRSb2dpNktNSUhzMTFuZnF3Nm5FLU4ybS14c0l6RWF1SWFvY3k0bDB6S08wWGQyNmVrNk8xX2t0MWVYVDNubDVMRmFtNXlSdU94blpsQUFNMjA?oc=5",
+      "source": "인공지능신문",
+      "published_at": "2026-12-20T17:59:20+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "73bbd2467d832ca29f1b755f246e04edce5e0034",
+      "title": "추미애 경기도지사, 반도체 방류수 '상생 구상' 결실",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ia3lEd0kzUTVkdWc5LUNKSDcyejhkZFJXeGhHREhxZk9YTVhvcmRhbkQ2M1lqVG5GSUhfMVJ1Y2NzNGtPemlORVJTZVRWdmtVNERraGtKemFSc3ExRmJjUGtmNVJvaWpfMkRaV2RMUQ?oc=5",
+      "source": "인천일보",
+      "published_at": "2026-12-20T17:54:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "32fe5d5dabd4963a70a67a26f30b8318d629c2a6",
+      "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FZDVLN09FLU0xLTNQc1NSZFR0U29MTXFIYzItZXRpUUw4X0dtWEY1OGplckZMVWg1akdqREc4d0VMVm1HZnNtck5ZS2p5d0xwVTJjT0pvRFNNdw?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T17:51:04+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "f99e92317fc1b88eda6a52885650529f673a41af",
+      "title": "\"반도체 공급과잉 아직 이르다\" 빅테크, 2028년 메모리까지 선점 경쟁[주末머니]",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42WXdFYktNQWFhVmZKVVlSOEZmeXlkMFp2LWlGZGxLQ3FxV2Ywd0R1ckR4dk1sWkR4T1hYdzVVTFRWRm9VcGZCN1Z1cnFaRzZpSnQ1RXNhZHJFSDhwNnlaVQ?oc=5",
+      "source": "아시아경제",
+      "published_at": "2026-12-20T17:48:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "ecd770a4f6ee220a6ffe9dff569ab13a8b9be343",
+      "title": "[사설] 반도체 방류수관리 상생협약 기대된다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwVThrYkp6OEFTT0dPbm41dkxWd25BWmx3UFpzalhOckdGRTE3QXZrTlhmSk9lMjhqTXgwdkVJWVd3eTdNajEwcDZHWWxOVWkzR0ZLeGp5bjZVM2ZEX2FiOHBuUEhMQUJ4V3AwdmtCM0Y?oc=5",
+      "source": "인천일보",
+      "published_at": "2026-12-20T17:47:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "60013047376df2c72ea66a23bb803bdedf4f9cbd",
+      "title": "경상국립대 황보순호 교수 연구팀, 반도체 초순수 AI 운영기술 개발 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxOGlCRGdvOVRNckp3dlRJWEFiZHZ1VEdOOUpjVi13Q1dfSXhyc3NGSTVkLTl3T1VSd2w2QUpLMmp2RklpbTBiQVF3TFVzQ0wwU0p5a2J4RmhRUURlQlMyYTdBNTdxYTcy?oc=5",
+      "source": "경남도민신문",
+      "published_at": "2026-12-20T17:47:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "3421bf97072a8fb6d55428f8c624fdefad85b0cd",
+      "title": "반도체 빼면 韓 손해봤는데… AI 초호황 무시하고 막무가내 압박",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Tk1fdzAtbWh3emx1czdtdFFWaE1wQllOSkhEazdka1lkaEI5R0tCUGZ0NW5Pa1dqM0doTHBsaW1QT0FfTXVmUUtGRDhXdnFtbGfSAVNBVV95cUxOZGk3NnIzVlZsaWxtaktDTHhxSnpHY2k3THhweVBUOVFURGVVMlpzV1o5a3c2MGluLVBCdzN3T3NPMjY3SDJPaG41NG41ai01amxtOA?oc=5",
+      "source": "서울경제",
+      "published_at": "2026-12-20T17:46:40+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "309d6adc702eb53d8d4bb9d327fad1ea46ebf75e",
+      "title": "김민석 “반도체 초과세수로 국민소득 높이는 특단 대책 필요”",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zTTZya2RtVEdTaHJSa21sRkhIYkF6OG9TNTNMV1JCcF9ZM0wxZWFqbFNSNjlndUMydEJIOXJKQ05VWV8tQ1RKTmpjUEhtVFlmR2tQb0MzUFpqX0FyZHFwNURxRkhCUjQ?oc=5",
+      "source": "강원도민일보",
+      "published_at": "2026-12-20T17:36:29+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "3685740496026e8dbb7b5b5fcc1fb874a0c7a435",
+      "title": "구미시, 내년 창업지원 예산 68% 늘려 42억원…지역 제조업과 협력 확대",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1V0RKbDljMHFzNXJ2WkU0MVZCSDQzd0dPeUs3cGw3blRQWkU2dEt0N3pFUU5XaWdnQ0w0TkVpc2psb3ZqLTlCZjd3ZlhsUk1iaTlIVmtWd3JUR1U3ZVpKVmc3X2FObnBrMzhZbmo0Zw?oc=5",
+      "source": "경북일보",
+      "published_at": "2026-12-20T17:35:30+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "a108ee9540448f3350e354b66ec6df684e07e421",
+      "title": "'반도체 생산 전국 2위' 충북, 클러스터 유치 승부수",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FRENrOVlCcFl2dEpZNlZLSHNkSXJBMXhHRGJibGVTb0Jqb3EzLTZ0bkNnR1FrWWNMcm1hcWJ6cnNVQmEzV0EyZ2JZX3BkcGRKQXBYU0l0WWNsdF94d0hCQXhtMVI4NENKNlE?oc=5",
+      "source": "충청매일",
+      "published_at": "2026-12-20T17:35:03+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "420d122a58a9159c280dcada850f60f327a1fe26",
+      "title": "‘파죽지세’ 삼성 반도체… 1년 만에 ‘D램 왕좌’ 되찾는다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZMFJTM2dnWmZvUkhoZGNxYklwdmlOeXRxaGdWV3VnNTR2R0NWdmozQzBiX3A4NFhrc1Nva29iZlhOdW9hMkliSThiOFVMV1hpOUhnSTVJWnRjR2RkSDl0ZGxJT1Q4cVF6VHBVSG93?oc=5",
+      "source": "아시아투데이",
+      "published_at": "2026-12-20T17:34:31+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "d661111f0b9e1e0dd5b1ee08b861d8531e23a371",
+      "title": "대미흑자, 반도체 반짝효과 … 삼전닉스 238조 내놔도 美 추가요구",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wV0oxTzBFbFdaZjRBa2J3X3YyVS1VamhkbHBfRTRETkgxRjdZd1drbWdoQlI4ajUxMnJKSmcxZXNManFSOHp6STNZNW1nZnljLW96OTRB?oc=5",
+      "source": "매일경제",
+      "published_at": "2026-12-20T17:32:43+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "d67b1de87b0516a5e527e17bdefbe7496603e652",
+      "title": "용산전자상가까지 뒤진 미국…트럼프는 “대만 반도체는 중국산” 발언으로 논란",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlWUVCbUJqOFVRelZKY3FGVHRqdTJXUDgxSTlOSVh2ZWQyTnRBc0dhYnFDYTJaTXJJc0N1U01pQzROTV9Kd2xkcTlFVWdiZ0xuWFHSAVNBVV95cUxNZWFGczJQYk8xQjBwa2tpNVA3Qi16VGRVYjZ2RFJPTlBMYW1ZNW9Ndl9yaWdsaUFPQjZpZDgyaWN1MjlDNFFrS1dxQVhZY2hHMTkyRQ?oc=5",
+      "source": "서울경제",
+      "published_at": "2026-12-20T17:30:29+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "86a786f81d296d86b8f65a328285471cae675522",
+      "title": "‘K-보너스’ 주장한 김민석 “반도체 초과세수 활용해 소득 늘려야”",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41SURHSE9Ycmo4bnRXaFJxTEVlVlM4akE1S3NYYnN1WG5FdFJMYmNPanJQSlpRQmhmNkktN0Y3VGhwd1k0cnE2VjlUYTZIaVNOV3VwRlFvazFCajd0c3JhMk9oX05LU1otZHlGODczVVRzWGdjS0dn0gFmQVVfeXFMT3YyYXhTOXJJNVlOdjR5b28xdGw1WkhqVE5raGU4dm1rUjJlNGtZN0pJT19mazFXM0pYVFRULTY4R1k2MzZYMnVOSjVGandMeEZodVRJZXlRX0hXSlA4TFhwcmtoWmRB?oc=5",
+      "source": "동아일보",
+      "published_at": "2026-12-20T17:30:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "f77962b2ef99ded91e12eb4de1de5cf423b3d949",
+      "title": "\"반도체 성과, 몇몇 기업에만…\" 김민석, 국민소득 증대 주문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oRGxrYW1mcUI1RUNiVm1mbEdDcTVZSGJIZ2cxLVdRZ3VqWThLdjFpTk5zQUZhNFRHdDFwaE1jTUN2TG1EbVFoRHhXVWJnYTR2NXdfRWFZRUdjdw?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T17:29:48+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "645639faf7c366ebbbf58385597c585dbcc81086",
+      "title": "김민석, '국민배당' 재차 시사…\"반도체 초과세수 활용해 소득 늘려야\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3MFpEY2VZSktEaU9hVFlabm1ud0FfeDItRVh3RWhTV2dMSXVreXUyVzVJZlBHSXE5MHVURWRvaGt6YTZJTmp6S3NhOTBFeDNELU8ycVRBVVB2YUhoUkJLclc2OEwwVFJOOXc?oc=5",
+      "source": "www.hidomin.com",
+      "published_at": "2026-12-20T17:25:43+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "3af7ea6ffc757cfac8e6701168477bad28e82454",
+      "title": "김민석 “반도체 초과세수 활용, 소비·고용 이어질 특단 대책 필요”",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mbkM4ZVc3eVB3eVZadTJCeXZaUm1kQURxQ09FMUM3NF84NFh4aUhkdHRmc2I3YXFfUnc3OUZ4S3FSNFFOajJ6V21ZWVBUd0hicVpoUXJyYW1xZUc1bXfSAWNBVV95cUxQY1pqT2lFN3g1UGZlSjNOWF9Yc0trM3VMcjRZNnUyQmEwVU9MLTRPTjRiX20xa3NOV2lHb3VHM3djNmVlU180RlRPd3dyLWVlRklVMkk5clQ2QnNQV1d5TWJ2aVk?oc=5",
+      "source": "채널A",
+      "published_at": "2026-12-20T17:25:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "768fde0e2ee296895c61ca432cfdcd6629d53085",
+      "title": "美 반도체 수출 통제, 용산 전자상가까지",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEI1emhxNFJnUzVjc1VxT19mTWdsOF9LOENpZlV1ZFN5SEpPZkpTNGtzeWhzNHh1RGQ0WHpIN1FjZHEyd2psNGVNbEJyc29XRnJDU0wyUzhfcDB3T0hIY0V6cVVnZ2VvcUJxMXRnM3kxQUNuNElCUGtFb0IwajlaOGhZWQ?oc=5",
+      "source": "조선일보",
+      "published_at": "2026-12-20T17:23:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "4b13b59ad55ef28fe337b9913d0fe2a18e73975a",
+      "title": "하노이는 혁신적인 스타트업을 지원하기 위한 생태계를 점차 완성해 나가고 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQktYbHk4QUx0OVpVWTZvMy1sUmZORWtHMXIzeEc4cEN3bnYtQUc3Y2FaWUE5VXM1VzNOZTJhd1d4RXVQY3k1ZG14UWNSUDFFX0ZGN2ZJbUZDaVJUVUpESjRpVk5aUnlRNDhueGJQVmN1LTlIUkpfMjFkak5UQkgzdVNhazBqc2l3bUJFRlNQckg1dkpxem1pNDBn?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T17:18:36+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "6d3f028a09855cdae23157098ad2b73ae029a2d5",
+      "title": "시스템반도체 기업 '날개'…경기도 개발 지원 빛났다",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VMzN5WUxjVEJ5Sm1FdERwUWw2ZDcwaUZwOGtQU2ZOWnpBNTQyS2JHVUNoVmZUanBNWjNraEtzWXJFcVZvVlAyYzhxWVp6QkNqNDcwZnVGYllsSnR2VWU1b29fTFZjbTdocGN1SE9Wang?oc=5",
+      "source": "인천일보",
+      "published_at": "2026-12-20T17:18:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "c6e043c5e36e5693bbaffcbbddb143fedcceb7e6",
+      "title": "충북도, 충북 반도체 클러스터 지정 본격 시동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoVGotMWkwUWFUb0lZZDg0dVV0dFFvQWJOTnVzdUtzR0NJeVZoa3Z6QlVTWHVmanZZQWZZdlc0cUdKV2lYcG9FdWozbF82cFdEWF8xYlJieHQwT0REOUNFZXZJcExnTGYwVXVPMC1SZk4?oc=5",
+      "source": "충청일보",
+      "published_at": "2026-12-20T17:14:02+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "0044f6baf21344d14b93243210b3ca00b52c6335",
+      "title": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOFRiWDF1UDZIbEwzTzZBSFRocnR3ZVZvTTFNQlhSRDJkZlY2OEpxODJ1Um5XSm5hb2J3WmtUc2hvWTk0ZnZYeTNKSnk5V2RYOGRxRDhxWElDZ9IBX0FVX3lxTFBtc1FpcGI1VGdmRjUtYVVVOWQ2T3JONWdvbzA4ME5jc1pma1hpUXlaUkhadlJyMkphY19QNEZ0ZXZUdG1lRENaTGNBb1ZnbnVYNzVpZ1BDUFJaSzdWWjZJ?oc=5",
+      "source": "경향신문",
+      "published_at": "2026-12-20T17:14:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "5b9a3b6250721bc46d969b403b86ffdf862b6b2f",
+      "title": "[이번주 증시] 산타랠리 마지막 관문…수출·美PCE에 쏠린 눈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWFhOX21SbkY5TUQ1VURaWDdSWEd1SldrM0w1aHhxdlNxREtPT2hHWVFmR0xoYVhRWnJWaU1FeTlQUmNKalYxM0JRRlVhMjFmUDdGLXNham05R1FpamxSSFBVaGV2SEphOHdlUg?oc=5",
+      "source": "뉴시안",
+      "published_at": "2026-12-20T17:12:33+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "3e7f527c9e8ac2e47196f2bf2092697078a23b75",
+      "title": "[중순 현황] 12월 중순. 27년을 바라보며",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNm53M2twdUZZQ1h1LWhRVThqT1hNQUtzbkxSZkFHcUkxa0wxSkhCT0VfQjU1Ykp0WFpZT2tRaTFUTnVsYkJXQUlfYkM4YmlxQXJZN0FYcnlVbjNEM0h0SktiT19MMEdIZlhJUjFwTWN6MHlJQ1QtMzlnYUh3cFZyQW82R0IyZmVySVE?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "published_at": "2026-12-20T17:12:00+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "edd3162d69cf20493a45d2f50b9c5d42873c4357",
+      "title": "\"역대급 돈잔치 벌였는데…\" 반도체 기업들 '먹구름'",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83Mmo1NkpBNDZPYy13cUdEQmlWWGswUXR1SmJ2a3Zpa0gzM2VOLVV5bjI1VEhWNmpQVDVqNDVkZmxtQmJNRVFFejh6X0JvNHpfWlRSUW5pcldYQQ?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T17:07:17+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "1ea8dc96418b0d21317c2ad2ef6d46b8ec476ef2",
+      "title": "당정, 반도체 초과세수로 민생대책 모색…\"소득·고용 확대\" 방점",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TQmR5OUJacGktMXc4Z1RTdlRfUkNCeGp1SWl1aWZZckh4V3NRWEJjSHNjOUZMRUVybThQZFhSZDJEc2M4SmM2aDdpc05Id3pJdkpjRl9DdGtXNFJtWVRkREdVZV8xLUd2NFhmQtIBckFVX3lxTE83X2V1UjVxZG5KQzZ6RmxlcWJYS2VhTG5kOTlFaW5mbW9lTXNhMDhYd1NENEJ3Qk5BaGdwa0xFZTVvem5hY2VUR3NJRGRVZk9KaEdiYUYxWEFWOXgtT084NG1UVDRpYlpEZFAwT3JseVNGUQ?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T17:05:55+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "027b6d951da80b59af1573dd3fed87601dbcf94d",
+      "title": "“호남의 새로운 100년, 반도체로 열자”… 호남 반도체 클러스터 조성 범시민 연대 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5laUxHbTd5RUlVYVgtaXpnRGIwOENNQzFIYzllVUdhcTlKSzJXM0sxNHkyWUQtbnlpQ0hBV2k4M243TDlCTWRySVhQajlPVE5VOGlERXcwQ0FqdW9UUllpa09YTWxZbUh1Q2c?oc=5",
+      "source": "뉴스깜",
+      "published_at": "2026-12-20T17:05:36+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "5344a3bde2babfa096324b7410056dedd6aea0e4",
+      "title": "中 추격 막으려… 美, AI 반도체 이어 알고리즘까지 빗장",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXVRUHdKSXlYN2hyZWcxTk5fVHVNSlBnakU3aHdDTjB1aXRrWlVHc1Y3MlFTRFVGZlBqWnZycWFTVUQwYmxmOGx3MVNlOXhrUHVjVG52R28ycTAyN2JyRHhqa040S09aLXdLZDU0SFRnUWpJZUNxM3hLaWFlZEEwQldmNA?oc=5",
+      "source": "조선일보",
+      "published_at": "2026-12-20T17:03:45+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "08c5990102d7d2d7240f1c692322bba996620134",
+      "title": "경북문화관광공사, AI 분석 '경북 일출·일몰 명소' 4대 테마 제안",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51RnRYMEh4b2ZXRnlCWmdsYjNuMnBneDAzYlg3RkR3SE1mZXBaQUEzRlhxLS1TNEJ6cG9YTnE2dUZJSUlXOW1pVXJPVUUtVU5Hd3RwYW10b0t1Q3dD?oc=5",
+      "source": "뉴스핌",
+      "published_at": "2026-12-20T17:03:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "5341bf6f99bc6bd2e264cda2bf48579891f3203e",
+      "title": "김민석 \"반도체 초과 세수 활용해 국민 소득 증대…특단 대책 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93eHE4RmlDbDBRTmZOUFc0alVRY3RkNmdmU2xzeXVOdXZnYVVxMkxOZm5lLXNqbWRJOS1jSERlbG9hQXhFNWVOMnB2TTM1NHVWdFJKaXZtVV9XME1P?oc=5",
+      "source": "뉴스핌",
+      "published_at": "2026-12-20T17:03:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "69f7efbc1a97e0a51a163ba38105c0c5524843b4",
+      "title": "반도체 일색이던 ETF 시장…하반기 해외·채권 혼합형 늘었다",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTlteFlYS1N4UnBRUnZ1UEx3dTBRTDZRZm0tWEN2UXZyVEdURzdweWcwZFpXTnh6Q0ZPdFlkalRybWNybS0wX2pXLWNIWEFTTTFzQWk3TEhleWR1d1h0UTktbFg0U3pGbmxzUHk2WlYxczdVSnFTZ0h1M2UzRTBYdjBjNDcxcWt10gGcAUFVX3lxTE1UdnRHUXZWdXB6MVVVTEg3X0ROZU9BcWpNeFlLNGV2My02YXQ5R2FiakJ2NTlSWmpmX21TQjMwWmZXUzZiQk9sVk0tRnhSYm5jZ3hqTnZHRi1JMnFMNU9aUmJlS1ZfMEctTHE0dDBBR2tMTWpKZjZENGRSZGZYb0Y1YkpJYjRGSXdOYi1IVnFLbURQcjM0OFhXXzY5RQ?oc=5",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-20T17:01:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "56e450b7fa0f2fb434a4c211df2136681da6682c",
+      "title": "[뉴스후] 베이조스·록펠러 이름 오른 탄소포집 보도…한국 기업이 따져야 할 ‘순제거량’",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nYVRqR0V0RmRoTThqd2dQWGNfQ0RUMVFNbGUwQkpmZk5MQllXeVN2NUloMU91bE9IVU1WSU43NXhCbTRiRUtxcjlUdlRUZ1pyYzJYQjhsZERIOEFmVHc?oc=5",
+      "source": "데일리연합",
+      "published_at": "2026-12-20T17:00:03+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "9e304d0bcc75f9b88546ac372ddd781c7957425a",
+      "title": "[단독] 가전 넘어 반도체로… LG전자, 메타 인스타 칩 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRFBSMWgtMEdEd3V2OUxrQWJld0gxXzhndkRFQTlhMWQwOHlYYXNLbEI5T0E4bGN5Umc3c2dZZ19YdjlSYjFzQ1RfakRZeWpZZ1p3ZHBuU0hRUQ?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T16:55:02+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "055d99fd5800850c590ee9023d142b5e34e67061",
+      "title": "연금개미도 공격모드…채권서 반도체로",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IeE1EbkhUdEFfRWFYZHgyNEowOVd4TkJxckhvZV9kYWk3U3ZYTl90NXhZRFZXTU9JaW1QY21jRUJERWpMa0pCRGNXRklGVEY2U2c?oc=5",
+      "source": "매일경제 마켓",
+      "published_at": "2026-12-20T16:54:03+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "2dbe14f2a6b1dab42a86e2108bfbbddce3adb65d",
+      "title": "美 ETF로 자금 몰려…올 2조달러 '밀물'",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRUpvY2ZIeGwxZllLVkdPd2dNZ2h0UUhhRTYwVHJwSTZqU0tEdGlaeTdyWHlXTm9vaDE3QXZwRkhQNW11OFl2NXltQ0xNWW1PdlE?oc=5",
+      "source": "매일경제 마켓",
+      "published_at": "2026-12-20T16:54:02+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "8f39384cececf2f26690846c316fd986cb65df9a",
+      "title": "경북도, 반도체·이차전지·로봇 미래 먹거리 발굴…오는 2027년 국비 확보 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kVVlwSHBhMjJSTlQ1ZDJ2VFJycjMxR2NQZlFsbkVnOG5iMEFVYlhsNFFsWlRRbXNfWWRaTlVTN2N0dnhPcWxQNHlpbGZBdGVzZ21nUHlneFdzU1c2QWFBbzJka3RmZw?oc=5",
+      "source": "이로운넷",
+      "published_at": "2026-12-20T16:48:09+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "9c11af538d00fd2e35ba7df634fd4a59d90a3991",
+      "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDB4d1hwUjg0QzBZc1FNWFYwSmowbENldVBtTEN2Njl0eVJOVmw5QklHbW9oWTZFT2YzbFhBVGtZcXRTWlExNFAtRmRNdmhOMDRTZzg1dFhIdnpIUElqZUx2MnFMV09VTG5Pb19FRnBVS3NlOVR2WF9XRDBLQVZ0RDg3RXNsQml0NC1wVlJGS2pHNkNLWnM2X2NuU3ZLQdIBsgFBVV95cUxOc3NWRUhWeFpFekU5c2R6ZnRKNXpCMm9vbXE3ZDEtRzNGNDdjLXhGcnpfWGJPNHB4RzJtdGxNN0ptSG54bVYtNzg5ejJGV3BrVkxNbFZrVjRNTWpOUC1Da2ZfVzRnUlF6aTE5S3Mtb1BpdGhKRXVVTVNzTEJLd1BXZklDV2ptQkRPLVhMUjF5d3J1dVYzNEh3YWI2eUY0SVkxcEREYnRVTGVnSmVwSXlOeS1B?oc=5",
+      "source": "Chosunbiz",
+      "published_at": "2026-12-20T16:46:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "6c7c574db86eb9b82595bd3c9b65d68fb68907b7",
+      "title": "경북도, 글로컬대학 4곳에 350억원 재투자…반도체·피지컬 AI 전문인재 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKZTRXUnpoNDZsdnowVTZLQ0FLOThxOTZSMzEwMTEtVGxEQllnX1o3cy0wLVctMC1CM3FYRGZ5eWF4Q3hseUJ0cEZYamFSZEU0M2xiMVY1SldiVjllclBFV1VlRHB5dw?oc=5",
+      "source": "이로운넷",
+      "published_at": "2026-12-20T16:44:14+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "1143a1755f8f1cedab91c18a740fc79f009eca42",
+      "title": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01R0ZERXBmODJWU0FkNV9jVW5LOVZXTHpXNnNZSkJHZWI1ekI4c2RXck9lOVZJNkhzZGpBTFprNEdubzdMVktWbjI1U1RKZEk4NDdYZVhvQkpfQdIBX0FVX3lxTFBGMmx4WWNSeTB4RG1fNTZ0V2ZFTkRYWk1xTWwtdEVqakJMOGNNY3d6eFVYUTZrM3Q2RmE5bXgzZnZ0R2xEdnlaZkNnSkk1SHRrN3BvOVBjM3FGRFNzdmZR?oc=5",
+      "source": "경향신문",
+      "published_at": "2026-12-20T16:36:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "2f5781546d2eb0141c4670c1f3194f9790ea3298",
+      "title": "[속보]김민석 \"반도체 초과세수, 소비와 고용으로...정책 개발 중\"",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QTVZ5STYxdjQ0U2RUSHM2bUZPb1lBSHhSbDM4UUYzTDN2Y1NQdU91T0lPNF9kX2RmaU1HeEdleFkwSEF3QlgwdVFXYzRJZ0pSdl9iOE1iYnh1VE1SaHVhenJERDg4eHB5M1phUtIBckFVX3lxTFBMcXFfb0J0b3V6dE4xUXIzLTd3QXBDMjRpWUMtMS1fZEdRQ1hpdWwxeHVkX1BUMWxCal9IMkhVbHBvXzRLMVVLdjNXTzF2RDNDNUVqbk5GTzNMWU9ZLU1RTnpMNlJVM3hDTm9fUEpPNHFiQQ?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T16:34:58+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "405e9e5aa66aae80cb9783a00425efd70309aede",
+      "title": "업스테이지 찍은 美 VC, 이번엔 'K-드론'",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTi1iMXpUSFNSQXhFaElTWWl5VjY4cWNmdmZvNU80dGludS1uRWRxNDN6MmFQQ0xSRE51WDFLRElUR3N2QTlIZlRKVVZoNURjdDRGZE83Rmp2RnhTSnJRX0g1THFhNDlKZDh1bU8tdUYweFBjaVlUOThIT0JLRGNpRQ?oc=5",
+      "source": "이데일리",
+      "published_at": "2026-12-20T16:30:24+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "8f2b887d4b217ad95264a460eb3f0acbd7b82028",
+      "title": "경북도, 반도체·이차전지·로봇 연구개발 과제 직접 기획",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jbDZ4bzQ4VEZ0ajNDUERHNTV6T0h4clNsWUJ6TG9ualoyd0ZHQjFvVmtiNVQxNVlkaW5FYjRValBGNWp6V1ZKRDhVTkVVZEd2c3pGdi1tdVVRNmdlQm9YVl8xamdESTJ0djBKVGw0OA?oc=5",
+      "source": "경북일보",
+      "published_at": "2026-12-20T16:29:16+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "d8c893083374e319080c17ff52ff080f005310de",
+      "title": "트럼프 대만 반도체 ’중국산’ 발언…대만 공개 반발",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11b0h0d1lTZXVncmxnZFktbjZha3dsWnRwZ0J4bXhuZmRIS0JLQUVOVjJMRlhORXVYWTNYci0yelNMVjNwQVZDSUNNU0ZBbFBfRzlTdXRhOU84dGJSdnpsblZTNnd1Rmc?oc=5",
+      "source": "연합뉴스TV",
+      "published_at": "2026-12-20T16:26:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "2f618d4cf076904af1a4941acd2b592030fdb095",
+      "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 공개 반발",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUOE5sS2pPaFdJTGtLNmtEMzFBdW5KNUc3UmhNZ0Qxd0JGWVBHSjM0REM2VlZ3ZWUzWmgtQ2tlOGJVS2R5UVdEQ1RmRGdrREMxVWxpSFV4ME52TllTU3MtckVuV1NfTmVOSWdRblRYWEl6MTdVcFHSAXZBVV95cUxPTWF0d1ItT0pKOTlqYVFyUXRBR1lQQldKcFdfUkpSd1RjY3NJcENIMkdxVjhtNzJVOTlSS2JuV012Q0JLMld2OGx4Ni04el9tcU04cnRLVGZNVWFNS2FjeWI0ZWdHYzNZRUhRV2h2bGtuRkNPa25n?oc=5",
+      "source": "MBC 뉴스",
+      "published_at": "2026-12-20T16:23:51+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "5afe6bee9e734f76de58337de194e0e02f51ff9c",
+      "title": "경기도, 시스템반도체 기업들 글로벌 시장 진출 가시적 성과 확인",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVS1pNbGhwQXRmZTlSTjVqMUstOFl5N1BZSGpsVTVTUjdqT2N4N3dFbEd0TUlWUFp3OW1iM1UxbGQwcEk1TjBVRHY1YWNudHlaUDY3V3dPbGstZVBJOXNOWk5UdWs?oc=5",
+      "source": "매일일보",
+      "published_at": "2026-12-20T16:19:35+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "c66a46ee7815c83e9acac5a9407df39f0730755c",
+      "title": "대만산 반도체를 중국산으로 부른 트럼프…대만 정부 공개 반발",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0o3QlU1RUJzZXR3cTNWVlNlQUtuS0NEZ0F5WldzQjJlNGpjY0FQT25Qam9hR3BPQUVSX25sUHhLOUJIZ0JFS0pPa3JjWUlaMEY1dFhtdEpQQ0xDbWJsNldQRUFKODRiYVJZLUhLQ1VYTXYzS2x4WFBDSEM1RlZKUmlB?oc=5",
+      "source": "글로벌이코노믹",
+      "published_at": "2026-12-20T16:18:47+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "48d7d5cb50a50d16f1f0dcf413610773cb3a6218",
+      "title": "충북 지자체·기업 ‘반도체 클러스터 지정’ 시동",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ETTJSVzduRWJLQ09LWUdYV3pCOXExQy1uc1p1TEJFRlYxUENuY1FwdHEtX09JV1BZTzdJVVo1d1d4TEx1d3g0dDdVWHZtNmN2V3JFUG1yR3hGNUpYQUhtcXBGSlRXVXVSTE1F?oc=5",
+      "source": "동양일보",
+      "published_at": "2026-12-20T16:15:31+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "2299ffce7d510a1b12393a8c7e1252513ad72b4a",
+      "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83NWVydDlPeEhzSDRRZkU1c3JidHUzSDlIYzZQcXdhZzNKTUZtVk9OdXE2NGVkY0F2cmdlNGZkYVAyakN3bnFwTDl1dVVfMWhIR2ZuRUc5ODM1dEx4ejlXTdIBYEFVX3lxTE83NWVydDlPeEhzSDRRZkU1c3JidHUzSDlIYzZQcXdhZzNKTUZtVk9OdXE2NGVkY0F2cmdlNGZkYVAyakN3bnFwTDl1dVVfMWhIR2ZuRUc5ODM1dEx4ejlXTQ?oc=5",
+      "source": "연합뉴스",
+      "published_at": "2026-12-20T16:06:08+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "ad8013d4eb159535d6b7801c0e159249cf8c29a0",
+      "title": "[주간증시전망] 반도체 악재 선반영, '5천피' 수성···산타랠리 가능할까",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFSHNFY2dTSlJJLWVJRlJTLTRKYWVjNTRsVGJNdlYtVkZNTWRtWmNONURnN1BOVzVGZlE0TVVXRWlBN1JnREhlQkdiOWZ6MG9SMjlRMG9mNEw1a0pBYXQwbVZFQjF1VHo5NEE?oc=5",
+      "source": "서울파이낸스",
+      "published_at": "2026-12-20T16:00:00+09:00",
+      "keywords": [
+        "반도체",
+        "주식시장"
+      ]
+    },
+    {
+      "id": "16d4160d5fbc51b8ff673562d4f3ba2e9c60876a",
+      "title": "경기도 반도체 지원기업 성과 공개…에피솔루션, 올해 매출 2.4배 전망",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5COFJGcXkyNGVNWFVCa1hiRlpFb2dDaEZhTWd4OFZsVDMteGhLVnlqRTZRS0xNWmlwLUVEeUFBWXVDRFVZRDJxTG5aX1BwcFZNUk12WHBxZEpzeTU0cEQ3TjJYOGlyNVU?oc=5",
+      "source": "제민일보",
+      "published_at": "2026-12-20T15:57:23+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "6b88ee5edd70afaca660a5feee8b1b8d4662b28e",
+      "title": "\"우리는 혁신담당 부처\"…중기부 직원들, 'AI 안경' 쓰고 일한다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFN1FiM0cxWWc0bnJmblkzZUxPNnY1RVBZZU54YldNdXFCWDUtTEZPMGhkTkxpNHFMNXgySXV6Q0VuZnJuTkl6eFlYNi1NX3JHUi1VUGtuOUJIbnpCdGZPNG0wMUpGR3pUalHSAW9BVV95cUxOQWpjVlVyN0gxTEotVXRQMU93SFotMXBzZ3hxV2ZkYkdzeEMyVGR1bGc1R18wMURXa09LVWVpQXMxX2h3OEt4OWFrREFTaDJBTG1MbHdBUGhjSzZiVFJmYW9wZE9qZ2ZvaS1aaWJRa1k?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T15:54:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "a118934d2cab46f243de9a3366661d2698d1511d",
+      "title": "경기도 지원 반도체 기업들, 매출·수출 성과 잇따라",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByckZyaE43TVN5dUR0XzZRN0l0VnJudzV2SkdzbEZBN2ZOS1NuRE43ZTQ2dC1kS3ZPeUFpYkZuQW04WGhmcjJjNXljUENsMjRaLXFlaUNHTHAwM0hKZ2hwTW1JVE12V09qVm40Y2thdUs?oc=5",
+      "source": "산경일보",
+      "published_at": "2026-12-20T15:35:50+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "f5bed14f19f5caaee8cea03ab7133fbd085f9e4f",
+      "title": "한미 '핵잠수함·마스가' 속도 내나..반도체·車 대미 투자는 부담",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SdEZwcDA2OEFmak1MRXFWNjBjc3I4alV0aE14UE5EM2doQ09vQmdHWEt3N3NYQlR1YzFyQmJjcjZfdXB4ajlKLXlfSjNyVzNhWjNQQUljUkZMcUxZZ0tFbGJIdEZsd284Vk1fRdIBckFVX3lxTE1yNjdDSnBRV2l6RGQtT3hLYi1iOFNRajYxdVpBaU5rVDRyQUJBdWRZY3VuLXVpSjB5aXdXM0dEcUdLZFBQelVGckJVY3U4R0c0aGY3Mk9DOHQ3UVZYeThaOUdBS1JFcDNTeUdCMUx1V2phZw?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T15:30:06+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "0fce4de94db26606943a88b8d30b542e86badf92",
+      "title": "[제21회 유망특허기술대상] “산업현장 넘어 우주까지”... 모빌린트, 독자 특허기술로 국산 AI 반도체 영토 넓힌다",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VRmYxUEdfQVFZNDhkR2s4Qm1xZUpBdThNWWFVR2tGeWlmZ28xeklReHloc1QzZzBKSW55NFZlWUs4NFhxd1FUYQ?oc=5",
+      "source": "특허뉴스",
+      "published_at": "2026-12-20T15:30:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "40da7da16def54e855fd0fb051abd1f9f30b9950",
+      "title": "“시애틀 떠나도 인연은 계속”…K-스타트업센터, 7년여정에 작별 인사 > 시애틀 뉴스/핫이슈",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xREFqN0pZSzVQbkh5OERDNmZNMXg5X3pvb0JDMF9hVVNjUTVzQnUyT21rTy1XN3RxcDU4RHA5LWxFV2I1N0NqUVNn?oc=5",
+      "source": "SeattleN",
+      "published_at": "2026-12-20T15:25:39+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "71bdd47ec3fea6e2f0ab3a866674dae6dad44766",
+      "title": "‘멸종 늑대’ 되살렸다던 생명공항 스타트업, 특허서류엔 개 유전자 기반 편집",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FQmZjS3hhS1lFdUdySF9iYy1vZ243VTdEWU53TEhmN2Q5RnBjTkxuMmtsV0c1ZHc0WWxWUjY2V3VXUW1aNUFhMVJuTmNrb3J5?oc=5",
+      "source": "문화일보",
+      "published_at": "2026-12-20T15:23:34+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "bd228c90e3c25ade3200cfaeed7c263366560961",
+      "title": "신발·선박·지게차에 AI 심었더니…벤처투자 '현장기술'로 향했다",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oMWg1bGtqNW1iQzNOZE9sZEVQSjh3RXBFVWhfc2FqRlpjQ296MTVnR0h6SGU4OWt4Q0FDN2laRHZjODk4dHFkWUxyU3RRS3BPMk9SLU1URXQwVDZvZUlhSkl2Q19YUmVfMnfSAW9BVV95cUxQV3AzeTVDY1ZTcS02UW1zTi16ZU9oTGl4SjllRFJoYTZCQ1dRdHdIaDdMclNCMUJtUVdWUE0yV2hwcDZnVmFDZHdSTTBHOE5rUVMyZ0JmbUtCTHMtVG1STFh0cW9PVkZnN24zVHJVUWc?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T15:16:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "6ce79df6ca1b2f4f75333c1ce6ea496ab945a09a",
+      "title": "[한국타이어]AI로 롱테일 키워드 2만여 개 발굴… 27개국 검색광고와 AI 답변 모니터링으로 구글 애즈 어워즈 수상",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNcW1OcjJVWGgxbW9wYVRJQWxKcXhMamtYNllzV1hrcDRDakdnQ3MtRzdJTElsNi1Cc1pmYTVKemtLNUU2XzJ6ZWw3MDZZQXVCeW93VWxfZmYtZ3BxZHFOaVQ5aXhRQVJoUDJ3V3J0aUhYOGljZUNZZHptTjBOTDBYeE9TQXpXdi1MY2xtaDJjc1g0aFgtSklmcnhoR3VOdWFPRWhySWMySnIzNC04M2VMUGMyT2NPcTNMNHpHNmZZQ2c5VkNLSVhzc1FwVUFkTmp3eFdTczBqRXNVVk9udm1jOHk3YUh4NnYzWGFDeDl0WU9BUnNtekxNdi1PaFo1dkFwb0RsU1FZV1JOazd1TVh2X2hnZVlvVmJMQk9xcFU1VU5MSjFQYmtpSw?oc=5",
+      "source": "https://aimkt.biz/",
+      "published_at": "2026-12-20T15:14:36+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "824374633831af33b8d10e1598f761918f5b5dfd",
+      "title": "2026년 전국 스타트업 포럼: 법적 장애물 제거, 자본 흐름 활성화, 창업자를 위한 시장 확대.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbUZheE84QndNajg3OE9RZWdObTdnMTVxV1hGQmg2aTk2WW8xamtPTllUc2NEbmo3aGJCUm9pem83R1ZjRnhHNm8wM2tWdXllY29XQWFfd1dQT200VUVSQmZUaXhlQzU4RlF3eHdicjFqSGhGWV9qR3VEUlhHUDBYVGlfbzVvcnZsb0lMRTJ5SE11M24zMjFCQWVtMWZ3TTZfTVZfSVdYTnkzanlHT3dTODhhc1ZtOFBCaE1keGJKSjk2Ml9EYkxhTWp0WGs2OG95T2Rv?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T15:09:13+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "780d4db794aa0c4a94f19637b991743930a074fe",
+      "title": "전남광주시, 군공항·반도체 등 5대 현안 정부 재정지원 건의",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94aFM1ZUY5RjdyRkQzdGh4RWlQVEVpcm12QTZ0bW1VcDJlT2lQSEMwVGExb19ET2U0ODBPSWlrdVhpRktKaHY3RUhUR0c3QldsbEhBdTRfa25YQkdNeEhhWDBTWWpYUDVURFVIRlhtSQ?oc=5",
+      "source": "전남일보|진일보",
+      "published_at": "2026-12-20T15:08:53+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "beefa5e2e7bc9be1d119246c4a8b816a500c9953",
+      "title": "스페이스X 용접공 출신이 만든 스타트업, 로켓·AI 데이터 센터의 '혈관' 찍어낸다",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HMlRyR0ZBSm1iTzNIY0FyUC1TU3pkMzM2S0lUNmRhRVgwSnlJY2JUQUJkbXhfQXI1ZWZ1M2pUOEJIdFBXdk5jT0VQTTliSWM1eFF1RVNzUWF4Rlhmb3JsRkk3Z2FPTjVGa0dLOUVn0gFyQVVfeXFMTXpyS1gwRDdvWmdmZUg3cDNKa0NmVWJ4ZllIX0J0Mm5TeTgxeWR6U1hPQ2FXWDRhdkJsVUV1S08xd1NtX3cwRlBGbEFCbXFKWmszN1h6am5CZXY0dFR3VTdSYmxqNGprNVkxTTZ0NTJHSmdn?oc=5",
+      "source": "AI포스트",
+      "published_at": "2026-12-20T15:03:17+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "28ff9f02f8aeb64fb67333866c9e6f807b15b85b",
+      "title": "71세 인턴, 6개월 만에 파트너로…스타트업의 '시니어 승부수'",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83MlpsRFJoS2NWcVlEeWpGZmtQbDRWTUQzZV9yM1NUeDZRcDBWblVMWm5LMVJYRW9JdWRpeU9jMTNwTTB5S0FDeWtKTWFxVTN6MDBlNG9WczJNa1BDSVdQajNzNi1nY3Z2eXfSAW9BVV95cUxPeF9JZnQ3cEVfUGs3ZTFZVUJBVzlKNlhPdE5fT1JFNWJBbUphVmJIY256akNTTWFqemVyRUxEYUYtQVk0YkNYSDhaamdLb1QySzVFWEluaERyZVN0Q3V6a0h3M2FsWmRhMFd0SHhTd1U?oc=5",
+      "source": "머니투데이",
+      "published_at": "2026-12-20T15:00:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "98e9ab567c76bdebe83407e424dc4ca255aa562b",
+      "title": "두 AI 합쳐 신소재 발견…KAIST, 차세대 메모리 후보 8종 발굴",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByMWtfQ05hYmFPQ3JqQWxhS1pYMExhdHVzXzE4RUV4TFp6YkdZMWxLYkwtTDJFay1QUms1bUxja3VyeUZvd0NhQlBTU1ZYN180RDFsRzRoc1ZkM3Q5Rk55dNIBeEFVX3lxTE9HRTVsX2Q0dXZlbDJFU19fRlFNU0VuN0VPOHhadXBfZkVseW1sQVJHWm5zSlgwb00xeTEzdGdCOXNHZ1AzVHZsRk1jb203QU5xdTZwbGVIN2hWeER6MmMxQm01WVlDX0dWd1lmTWxxaTZaWHJybENzMA?oc=5",
+      "source": "뉴시스",
+      "published_at": "2026-12-20T14:44:34+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "7b14ffdf688874ce88c6544dbe29fb822541eb80",
+      "title": "(종합) 반도체 속도전 내건 추미애…5개월간 방류수 갈등 조율 끝에 상생 해법 마련",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SU1BOT1MwTXE1SEgyUm95NWFBb0phb21jV2JtOVFPdjkxZUQweWNpMkxTa1c2OFhrN0J2ZWZScUttMkxha3AydDBPcnJWdHdkbzR0SllIdjJBb19BdjByRlR3?oc=5",
+      "source": "경기신문",
+      "published_at": "2026-12-20T14:40:43+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "7619b2386db3e48bff6da737e25c4c6c35610bc7",
+      "title": "한수원, 자체 생성형 AI 플랫폼 '하이누리' 국제표준 인증 획득",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZ21BdC1DeG5CUmVhR1hBdmhkS1pTekpPTHpweWl6YWpkeHdYTS1lUEFEN1R0dUZiVzk2WXRHUlpBN3pPTjc3YmQ5YTl0eWROc1E?oc=5",
+      "source": "노컷뉴스",
+      "published_at": "2026-12-20T14:32:24+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "9a34caca1eb6326a77dde857c407cea25341fbfe",
+      "title": "SK하이닉스, 정부·경기도·안성시와 용인 반도체 클러스터 상생협력 강화",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54S2ZjTEFvY3VLQWR2ZWFabnlVelNtSGp0RjFqVHpDQnc0Sm4wZWZsekt1Z0hESzdlejdVRGwwc2VYNkxVNnBtb2ZsZi1oTDNEaXZONklfZVhBRl9SMGdmV0F0NDFlUTR6ZDh6WTJEUjQ?oc=5",
+      "source": "산경일보",
+      "published_at": "2026-12-20T14:26:16+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "99215bad582424254d841777874fe82694b55ce6",
+      "title": "\"이익 70% 감소까지 주가 선반영\"…삼성전자·하이닉스, 과도한 공포 진정 시 '반등 시동'",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIRXZNbm5yR3pIRlozMGdjdm9XWHpjMkcwdzFfMkd4c2lCODZtRDl0eHBxd1Zsc2RQY2xxWXJSM2lrVVpSR1hJXzFVb0ZaZnZZdGpPTlpLMnIxS3Z2YlpzNjlobk5XVDJ2Rk1SSw?oc=5",
+      "source": "프라임경제",
+      "published_at": "2026-12-20T14:21:34+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "930e7b8b8ad1218f856f86f1f988e152176908fe",
+      "title": "인천시, 행정·민원서비스 AI 활용 확대…행정혁신 실행계획 수립",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qZlc4QUFlUkxDY2NCSFdwazZJUG9hVEx1cmdPR1hrZWpHNVhQT2t3YmRJZ3pjUmtFR0x3SWgyVDhzbzR2cDRDcjU2UVFvbHg4eVM3VEtpS0xid0NjVHg0YkJpVnVwbXNJOV9VN3FoMA?oc=5",
+      "source": "기호일보",
+      "published_at": "2026-12-20T14:17:23+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "bc4ff0f81372ade612d1da19fdca745a39e51e8d",
+      "title": "[2026 증시 실록] 4월호 해외편 | 나스닥 13거래일 연속 상승…월가, 전쟁 충격 딛고 신고가",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUy1DRnQwdWtGTDhYZDBXTS02Z2J6bzUwTUZ4MzRORElhd3g3NGtaRUFNNHZ2bXRjck02Nmp1YjFEbUxleTlEZHpCVTJ3Vkl4TzMwVkxjaU1sbE5MeERMag?oc=5",
+      "source": "https://www.theconnectmoney.com/",
+      "published_at": "2026-12-20T14:15:00+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "7544ce70dd1b143d6dc41e4ad78a4795654ed694",
+      "title": "인공지능(AI)이 中 7000만개 일자리 뺏을 전망",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aYzdKWndZTC1KdUw5aWtzdW9WRjd0c0lab09FQWJBUDBKREZhT2ZlZFZQV2RDNGRVZThMRGZtak1zMmhMWDIxaWVrU0N3RG5qeUliVXpsSDU3OHpHaXRyQzlDU3Rfc0lFYWU4bGNn?oc=5",
+      "source": "아시아투데이",
+      "published_at": "2026-12-20T14:14:41+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "f6138d38d8e3f4506b506a40562eff26d2d53817",
+      "title": "대전 중구, 생성형 AI 활용 행정혁신 모색",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuWVVVTWwybEJTTDNmMlM4NmpLd2JWZ1V6UHFYeVM1RGhVQzFMTUtGbzVOYkFsd2QzSUxCdWQtcEpBMGJvbnd3NWZab1h6UXo2SE9TWE9mVHBXbkJHNU1DdHZIS2xZU1hHTFZCT2ZXekxKZw?oc=5",
+      "source": "굿모닝충청",
+      "published_at": "2026-12-20T14:13:55+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "f4561c9e5da8e90ba065a56592abf1a2b4c13dd7",
+      "title": "주안영상미디어센터 성인 17명, AI로 8주 만에 그림책 10편 완성",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9naFk0UFNPTVN0ZzdqdllsSVdTT0laWmpXNk9maFJkZUd2Vm13Qld1Vk9qYV9wUlNJTGFqdlk0T1FXd1JhNjFvS19COWx2dlFDMWFj?oc=5",
+      "source": "유스연합",
+      "published_at": "2026-12-20T14:10:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "b18d0e6961125cf800623f950b2a40b4d2170426",
+      "title": "ETF, 순자산 400조 간신히 턱걸이…반도체에 웃고 울었다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyMzJaQm9tUWE0LUhaV1NzMDRCcUw0UWhJc0hpZzhnc0ZKNHNzSTc3YXZCMTJOeXlqRS1MNWJFeXhVdDVWLW54N3BIU0otNXczdm1jYg?oc=5",
+      "source": "이투데이",
+      "published_at": "2026-12-20T14:01:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "0317404aba743d718f7dbb4213d1d89ad4124551",
+      "title": "'광천터미널 복합화' 시 결단이 반도체 정주여건 시간표 좌우할까",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MRDhqNXpZekN3WmllcjdadTB0SWMtS2gwUkZRZ1N2ZlBZTnp0cWUzYnczbWxCMFNOUGo2T0ZERFRmMUZqVDN4RXlncGl0Um5yRmE5U1IyWVppcS1uWUlUZjcySjJJdUtHeER4RlJOUQ?oc=5",
+      "source": "전남일보|진일보",
+      "published_at": "2026-12-20T14:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "08a68bc85ef81e65280d49b266530a1c9b2f970a",
+      "title": "[주간 증시 전망] 美 물가·韓반도체 수출 주목…연말 산타랠리 이어질까",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VbEMyd2NSYmE5dnBfZ29tekU1eW10YzAxZUJGSGpmdnBHUkp1NDZvVVRYb2p6QkhlQmN3Z3RPWXlUZktWeGl4Z21Pd3lmelFwSzQydFBNT05ibDM0M2RVanIzWE9OS2d6REVRS2VTY9IBc0FVX3lxTE54UDVKZWl0MVE2azFDVkVtYktneXUzUTI2U3pxWmJlTUp5TnA1djQ4SGNJOVBtTHhkRG01UHZIU0NjYnEtWG1JaUw5bVJ5WUhTRmNNRi00ck5tS1R2TzZrQV9GUHoxYlhobXZzWE96S1lqczA?oc=5",
+      "source": "뉴스웍스",
+      "published_at": "2026-12-20T14:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "7d832f562fedf0966bf588d7b5f51021a2a9d0ac",
+      "title": "경북 글로컬대학 4곳에 350억원 투입해 반도체·피지컬 AI 인재 키운다",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pMVZObDVweHdUWWtBNWJWaWIyenhvSnFERW9xdkkySmVhdzlHQjVucU1OQ2xqc3hkdDlwWUtKNzRkZGJCZGNaVHNSVmlLdzNnaTE2SkdGZmh1dw?oc=5",
+      "source": "경북매일",
+      "published_at": "2026-12-20T14:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "a832a1d0718da84aa86ae0c75465b45181eb5f0c",
+      "title": "영남이공대, 반도체 산업 이끌 직업계고 인재 양성",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwTGlzNFlOd0pqOHQyRV9Hc1NUMVE2Mm1qZVNfUG9MNWtLRE41NWotS3ZaYVZKTWFmNUtyZGFCbG1id3pKUzVXTnZwb3hrVlNPRzU5SEM1Y0lndw?oc=5",
+      "source": "경북매일",
+      "published_at": "2026-12-20T13:52:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "e8672123a648ccae70c2e66c13378ed84d597296",
+      "title": "구미시, 지역 창업 기업·투자사 협력 기회 마련...'구미 스타트업 커넥트 2026' 개최",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hOWJ3SjN3SW54NkFVTXNOVTV5dmlHam1VRnQxVmUwTjh4MUN1Mm5RS3pEdER0ZVlNakg4aTdzRGRzYXN5cmZzUXR1UQ?oc=5",
+      "source": "아이뉴스24",
+      "published_at": "2026-12-20T13:47:55+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "1ef3188fdd619ce5af1c5b6abce0d42eb17239f4",
+      "title": "스타트업을 위한 자본 유입 촉진 및 시장 확대.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjgxYm0wQVdfZ2d1MFF3LTJjU2dzRmwtenJNX1BjVnhNdGU2d2JYS2dhTno2YjJCa3Vsd01kYlhGOHNKSk4zcUZPeHBOTUhNeVNfdERiVXdobE94TzB3emNoYU1Kek44d1Y2Z0VwU1hLLWg0Y2s2RWducDEwWXQwZk5kRzN1dW9GSmE5OFVyVVh4dzdrLWM5NQ?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T13:47:41+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "8b7986b613b524c66b8e8a253a88318bc434cb6b",
+      "title": "경북 글로컬대학 4곳, 반도체·피지컬 AI 인재 양성체제로 재편",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2cmQ2bE9oOUFxT0wwODZ0X2ZqVUFZZEF0TmZFSUhta1lUWWdoMklsbS14OUM5RHFaS09PS1BTdzJvVVppb2V1YlhQX2pNT0JCOG5NcEVnS3VKU2s4OHJyb0QzeWJuSE1GZ0E?oc=5",
+      "source": "경북구미신문",
+      "published_at": "2026-12-20T13:46:12+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "c84f004323ba5c8ee6809e099b1bc8ee89e402d3",
+      "title": "여수시, 여수국가산단 반도체 화학소재 공급 거점 도약 시동",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzWFNPbnpuTExRbkdVR2RpejJMT2toaXl0SVg0VkpJbkVHZ2tPM21kbFY3bTB2cHVfV3J2Y1RTRlNhazBpSVVRMTFHc1BWeHpQVU5aV043eWtPNWNkS1VoSkR0SHhlZC1waUxsd05QaW4?oc=5",
+      "source": "산경일보",
+      "published_at": "2026-12-20T13:41:12+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "599aa8610a9b4c6e916c984ccf1a465e89fcc08c",
+      "title": "2027년 주식 시장: 시장이 돌파구를 찾기 전에 기회가 생길 수 있습니다.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOVJkUHltbnVWRnd3TjhMVDlUa041S3c2MFFac3NLNGhRRjhKenF1VzFwdGFhRXRXakQ2c3gyRHdEdG04OGJVLUp3TjFSOHV2MkpjUkhyUjlXRTZoM3ZTVlFGWGl1U3ZFWUluck1CejZOejd6YzNfN2x0SlU4QjFKTElHNXQtOGUzVXFKTWI5c095TThqb2RfeA?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T13:39:12+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "4765536faa09178c454b9090b1607a96bfe32186",
+      "title": "구미시, 창업 중심 조직개편 통했다…스타트업 미래 성장동력 우뚝",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SczhZUV9WU2VkWi1TczY5SlUyeElWX1Nfb0dLc2lqbFp6MmwyNkRZMDZSaGxCZW5OY1RYc0hDSjlBc25EYm1qbUpvemh5ZWh1T0tiSTVoekxxZjFBZEJOalhn?oc=5",
+      "source": "매일신문",
+      "published_at": "2026-12-20T13:37:56+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "b06a83450c05fb2c945b7bed8a5c925b8b060df7",
+      "title": "AI가 협력하니 더 똑똑해졌다…차세대 반도체 소재 후보 찾아내",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR3VXSFdPblVmMC1aWVN6WUNfQUh2czR1WVFpT3VPTGVFLUsxUFJUbVNPcUduUkdOc0UwT2lKcG1Kb0tPdUcwWC0yZmUyVjlFeVkwd2tTaFgxYnhJNDJqeDhYUUhsRjZkb1o4SEFublNjR1dzUUt4QVVqUnp5dVVfYWhmZw?oc=5",
+      "source": "조선일보",
+      "published_at": "2026-12-20T13:35:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "846e2840878954835d61370728863d3b7f36fcba",
+      "title": "트럼프 “대중 반도체 수출 갈등 정리”⋯베선트ㆍ러트닉 내홍 봉합",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpQmdScTRyS011UmZlUnZPT054NnVtQ1U2YmNyVllYVFdEQTM4X2haN09YVl9xLXNZN0ZHRmZRMC1qdjI3c3ZxX2gwQ2NENFpTaldkYw?oc=5",
+      "source": "이투데이",
+      "published_at": "2026-12-20T13:28:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "6a01179ea6c1d957323f8c99c8f2996f7e177622",
+      "title": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xcUR0TzEyU0oyZUQ5YzZtTTdMVnVZWXA4ekstZEx6TGl1RW5hMDg1YUdaSGcxWUZVY01fbGRSdVRpMVRzN3ZkYlhZbkdadW0xSVRqRg?oc=5",
+      "source": "매일경제",
+      "published_at": "2026-12-20T13:27:48+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "0740270392482465ef3b2ac2cef6de77f0209246",
+      "title": "하락장에 ETF서도 반도체 존재감 뚝…해외비중 26%→53% [마켓시그널]",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sTk5Ndm0xSzkxUmstRXY3TE5JMVl0OEdwUlB0Z3ptdFdQTE9uc2l5c3R4Q1A4WjVEUjF0WTI0MXZRbnBxc3lPanFpODEtVHpPMlHSAVNBVV95cUxOQktudlhWT2JYUWtYRU52REVScFB4aERpaUNWRmRMOWRIcEVwS3NVeDNHZ213NjNxbkphc1JfSFFvTVR6VjJzUEhvbWpNNE5hMTQ0aw?oc=5",
+      "source": "서울경제",
+      "published_at": "2026-12-20T13:21:32+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "663540acc447d109ead8b854076a8d2738b3ff15",
+      "title": "“韓, 반도체 강점 살리고 자율주행 AI는 글로벌 기업과 손잡아야”",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IMTJYR0xaclpEd3hjQjRrdV9DQUlZdkFrUXBkM1ZIYW1ZX3NjQzJZd2Y5WlAtTjNVbVltMFAyYUJnUlJ5WkdoQllXT0tyTm1qcG4xYmpB?oc=5",
+      "source": "매일경제",
+      "published_at": "2026-12-20T13:16:46+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "7fe1d3ad8756d6cb7c78da641dd2e75318b8664b",
+      "title": "(지면만)AI 반도체 승부처 ‘후공정’…앰코, 송도에 2661억원 투자해 테스트동 준공",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HZkw4U1hGVHZ2MW42Zy1SUW0wb3BCdm01bWFQNTE0Um9hZ01GM2ZFSG9TalF4am5USWNhNXBRbzlMYU5zOTVEYllFM24tTENfSDlnYXNCOW1kVm1zOF9TRy1R?oc=5",
+      "source": "경기신문",
+      "published_at": "2026-12-20T13:11:50+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "d2f2b2a13f930182c776412f83e84adc79bc53c5",
+      "title": "김민석 1박 2일 호남행…반도체·군공항 현장은 비켜갔다",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6aEE2R1pub1VFZTVGQTI2andCdnVkR3htVkZTZWdoS1dFeHBPNjhZbEp4andOS0R5cTZkNTZYWUhwdHEzX0VHdEQ2U2REa3ZHUmlGN2wxSC1paFd3TUtIWkI0aWl1NkxUazhuZ0J5WQ?oc=5",
+      "source": "전남일보|진일보",
+      "published_at": "2026-12-20T13:01:09+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "7ddaa1c91eaca94de272413b6a2ba2beae1d7be6",
+      "title": "\"20조 팔더니 또 9조원\"…산타랠리 '이상신호' 포착 [노정동의 어쩌다 투자자]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVWU2WVVocGRXTnRwZU9MNlE4WUp4bTBPUFJXSzBUV2VNaGlaSWRES2x0dWFwUU5WMFliZlJGVE1STU9EUmdCVUFBNDJ1ZS1ueXd1ZjJ0N08yZw?oc=5",
+      "source": "한국경제",
+      "published_at": "2026-12-20T13:00:02+09:00",
+      "keywords": [
+        "주식시장"
+      ]
+    },
+    {
+      "id": "c8a079bd99eaa7e23371dd94b803694ef931b62c",
+      "title": "삼성·TSMC, 美 텍사스에 팹 증설…반도체 인력 쟁탈전 본격화",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMC1NV3d6cWNlTzhROGNUV3VzcDdSNkhoRXBKU1NmTnlGMV9xVjUxOTY2VjdObDVxRXdHa3VsdTdtaGdBQVhaWFZsZkJ6ekZjQmpfOGMxXy1GSXUzenJGV3B5Si1NUFFDVzF1WVh1OWNvcS1XRUZyZi05THZtMnpmODBBMHg?oc=5",
+      "source": "글로벌이코노믹",
+      "published_at": "2026-12-20T13:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "d8d3839f74b66c2a61a9762da0cab55f8d8d57db",
+      "title": "충북 지자체·반도체 기업 \"국가 클러스터 지정\" 한목소리",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdDZBY3NaQWtlOUxJT2l2N0tmQnBUUnVYMFd1WExjZGQ2cnRYOTU2S3BtbjQ2Sk9vQmRyNE9BSXNMeHVkZFZvM01pb0tZUDF3V1FvN2gyQjd5am9EcENPSU1vLW9Dck9TUUxyand3?oc=5",
+      "source": "충청투데이",
+      "published_at": "2026-12-20T13:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "fd36397ca482ce0fa2b45f9515e3f954f82d1566",
+      "title": "산업부 “광주-인천 잇는 AI반도체 패키징·테스트 역량 확충”",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40YU1saFRVOTZMN0pmMEwxcVRjUFZZTjhfcUhGRkcyQTB6WlM3d2JsSFItenFVaEdxNzFUR2hFRFlZd0JNT0xyd3lLN3RiaHE2WW90empwUjRuaVozM2FwWUNWZk85NHVZRjlrSQ?oc=5",
+      "source": "IT비즈뉴스",
+      "published_at": "2026-12-20T13:00:00+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "a5902f4ca9478f47282af57d2b0b4082d8f754f7",
+      "title": "구미시, 창업생태계 주역들 한자리에·GUMI STARTUP CONNECT 2026 개최",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0NWhxalViUlQ1bG1OTjNLLUZuYmZ4SkRvX1R3M1phajBXdG8tYWVldWxBTjg4RndkN0pCYVNVTVd0MXJT?oc=5",
+      "source": "다경뉴스",
+      "published_at": "2026-12-20T12:54:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
     {
       "id": "5059621aaf8a7275385891b0edc4a8f3b8e0816f",
       "title": "“전주시, 기준금리 못받는 공공예금…자금관리 혁신해야”",
@@ -70,6 +1141,16 @@
       ]
     },
     {
+      "id": "040f21965635d71883d8525bc76ab00eea99eabd",
+      "title": "초기 투자 57% 상위 10곳 독식…美 진출해도 판로·규제 '이중고'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBQXpUME80MjBWU3VFU05SWmhVbHo5dlAxMjk4MkJsVE9LVzVEcllGbm9zS21rMDQ1TjJ5Y1VvdVBZVlE2REZlX3FldVZxenc4UnQxYzktVjdFUm93Q1l4bXRVZTRTRE1r0gFsQVVfeXFMT2kyNlBQbHAzeXdva2lNWldkQXAwc1RoQ2NnOUo4YUlUQXFya2xPSTZIbzBSVVZpNTFhaUNaRWU1SG0tRk14M3FfNUlHSTVsQUUtN0FlSV9uUW82Z3JQYnFHc2xPeENfZWkxTHZ2?oc=5",
+      "source": "블로터",
+      "published_at": "2026-12-20T12:25:03+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "7b13bf78396167e3c40838493575f2f2fbcaeeae",
       "title": "경기도, 시스템반도체 기술사업화 성과",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6aG43cEdGVURFRzBvUmZJd2tmeGFXYlUxazVuZWdDd2ZFV2JrVG1zVWNGUlQ2QzlvX1VwbTdIMmdzSXV2ajB4eXFCQnV4eGM0RkJFVnVJQkE2bDdvaHNQcjZGbnhuM0ZnTXFiWUpn?oc=5",
@@ -117,6 +1198,16 @@
       "published_at": "2026-12-20T12:00:25+09:00",
       "keywords": [
         "반도체"
+      ]
+    },
+    {
+      "id": "6ee20759ea49c538475775287abda33cfb9e9203",
+      "title": "행안부, 내년 청년인턴 ‘역대 최대’ 채용…정부 AI 전환에 청년 투입",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZllldWp4cThfdmhhOGU3c2QwS2ZTV21IdWxONDh0RkdVY2NLdWdUSTdXMkxfNjhkbnFqRjNsS1BxYS1IMnBzN2NjekNrS2RJZncwTVozeUpVZUVVNzRuQ3pkZTdKR1ZBYnVtNU45NG05Z3RLcG5kZEdVTG95bEx5NQ?oc=5",
+      "source": "이데일리",
+      "published_at": "2026-12-20T12:00:06+09:00",
+      "keywords": [
+        "생성형 AI"
       ]
     },
     {
@@ -191,6 +1282,66 @@
       ]
     },
     {
+      "id": "7a85638390419978a4f353d9ea82501ea5e07f5b",
+      "title": "생성형 AI를 활용해 창업에 거침없이 도전하세요",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tRkU5UU9id1Rrbm51NEozTDlsVXEyT1hjVGEwVmFCM1RRWTJtSjF4V2l5Z1JjRU1pOWVKZ2ZyeXRfb2ZUZnpNQlRjcEhhNGtzTzJwQkFIdE9wdGhVNGJYUXdDcHFHVDVwcXpJ?oc=5",
+      "source": "전북도민일보",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "6d38136d9208e73949a1f7fa9b1fadf6ad90bdcb",
+      "title": "두 AI가 힘 합쳤다…차세대 메모리 소재 8종 발굴",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GX0R0SjA3QmV2TEdhLTRmZ2cyeWNLVGx0YWNtdzFzQ0xzd1lRbjFEanRISkZmQXNmeTR3OHROeUdoTFBwS1F4TG5aSG5UdDNubnVqdA?oc=5",
+      "source": "DongA Science",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "60e8392f204e67f69aa626eb16a7fc1fecce95c4",
+      "title": "KAIST, AI 협업으로 차세대 메모리 소재 8종 찾았다",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iSlE0dzdFeFV3RklteUp5RkIwTmp6am1mVElwbDJRT3I5UmNtWVgyQWx6Nm5wLVU5U2RId2Mzcm5UbENieGdJQUg0UTF0akx1VEJJREtMaHhNYlBFVTgyclVhMA?oc=5",
+      "source": "더테크",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "b5a877afc90e815eff0432498e2f71dc8b32f3f7",
+      "title": "KAIST, AI 두 개 결합해 차세대 자성소재 발굴 … 후보 8종 찾아",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wVkdtZDhUaHJlV0dOcDd3N0l0TnFZd0VKb3RIbUdaOG5UWjVCSGJDR3I2QXFPMEVMbmZoRVRUZE5Pai1lTU94RlQ5djNJQnhoTzdhUlpNaUJlbXBUeUthaEYwdURwMWQxR0padQ?oc=5",
+      "source": "워크투데이",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "5c9bce847857a7c72d74737e7bc7d5721ea3bb44",
+      "title": "KAIST, 두 AI로 차세대 메모리 소재 후보 8종 발굴",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNFdYMkRyUm1VQ3NtTE1mXzhkNmFtNU0xbzI3UWIyQk5pd1FzWFQ0cXljQkJaR0Z1d0tYbGJRNk1HVGswa0VheHFpcjRtUlluQjhZbmhMR05panhULVhEM3F2WWtUcmh6ZjRKRDF3TWdiRGpNdk0wZ1JjOWU2YVh6OUlEcTFfUGZPU0RLcUZTWm9vQ1ZoYkpsNXZxTnFSd0Q3bDY0UFZxNGc3V0hwQ2hoVldsdHJvOVM5c1pBY1JiUDBCT01EUHZlbmVYQzU?oc=5",
+      "source": "데일리안",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
+      ]
+    },
+    {
+      "id": "cc5a8ebcb1011b66d1cba00d59b748cf9003f306",
+      "title": "중기부, AI 안경 등 혁신기술 직접 경험… 기술 이해도 강화",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RQ2ItWVhfbXI0cHV5UUJqSjQ3cjB4NHFVUEFLTURCeFNwdWY1a1VsSDV1aUlVSGVwdXRuZGgzdkFWUmkxVUh4amhxNWFmOVJqaUQyeVdOR0NENVBEYXJhbjItbzI?oc=5",
+      "source": "매일일보",
+      "published_at": "2026-12-20T12:00:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "49f3eeeb64eec372d46c35ee0dee7a3d616b440f",
       "title": "[스트레이트 예고] '기흥 3라인'의 아픈 아이들‥100조 반도체 호황의 이면/990원 남는 사장님의 호소‥\"민생은 몇 번째입니까?\"",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6U2pwU0FpQ20zNEdCVjdpYnZSN0xLZEtOVEpvUlNoeGlIa1JXbDUySnJLZmk2RnlCZHpDblNtWUt2NE95UDZZNnpFVzJIeFNycnNZc2F4U2x1VGxVdXRlc2RIdmJTai13WVhB0gFrQVVfeXFMUGVlUW5VVHNGbXVIYW5QSUdRRFBTRTY2SGVXQ09xQllodldGSC1DSHhhTlM3ZkVra0hRSXRMRkl4V0tCTzNBemhVaXE5d05FNlB0a0luOWoxVEJKVjZtdHJFUklTR3FRb0dRbXc?oc=5",
@@ -208,6 +1359,16 @@
       "published_at": "2026-12-20T11:51:42+09:00",
       "keywords": [
         "반도체"
+      ]
+    },
+    {
+      "id": "1f47e566d706997055e2439a3a0fe91cb488af7e",
+      "title": "부산시, 직원 주도 AI 활용 우수사례 4건 선정·시상",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSTHFLOE9SQWthNUF4WlZPMk5SQWc3M2dqQXFxbEh6YnA3NWdBRXF3TUxRY1RjSUpLNlFiMzJrRG1IMjJXMkJNcDhWMkFDR3A1TXNXZnFVMExkVjhETW1HSTFjR0hwanIzZ3RkbXdR?oc=5",
+      "source": "국제뉴스",
+      "published_at": "2026-12-20T11:48:00+09:00",
+      "keywords": [
+        "생성형 AI"
       ]
     },
     {
@@ -321,6 +1482,16 @@
       ]
     },
     {
+      "id": "b31a35679d60a61561a4b23971f4a88eef4a0e70",
+      "title": "해수부, 1000억원 '해양수도권 육성 펀드' 출범...선박금융·스타트업 투자",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdWx0NnFmMTBReUlFMnZxRXNQb0h6a0hhRGFoSEVOeC1ya0JJS1VUbHFOaUhIZnFWWTFCNEg3QTUwR09XNTFMQVJlNUZ4WFVjSEZSb0ZkZG4ybWI5Y0xJ?oc=5",
+      "source": "MTN 머니투데이방송",
+      "published_at": "2026-12-20T11:00:30+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "9f176df9622e7f1556b067dd9c8bfd1cd988d210",
       "title": "[오경이 뽑은 증권 10대 이슈] 9000피 축포, 1.6조 과징금 찬물…'천당과 지옥' 오간 韓증시",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OTm95UDF3VTdNRDVGMG9KaXlqRkhwc2xmeTlqelAxa0xoM3l6cEVLU1AzaWJ6Nm4xSXNEYUpfUXEweEFIcGdtRDVMS0Y3QU4ycnhtcVJlNEhILVNEMFllSjlrZnplTTUzRVJScGJzVDUta2s?oc=5",
@@ -358,6 +1529,16 @@
       "published_at": "2026-12-20T10:53:00+09:00",
       "keywords": [
         "주식시장"
+      ]
+    },
+    {
+      "id": "7bac635d401b5048f40e9c394a69e8f2d49dcef4",
+      "title": "진주시, ‘IR 인사이트 투어’ 개최…지역 스타트업 투자유치 지원",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feDd2SURUVFNuMHR3YkhkNHlmS3EwTVRoTUtkTjdyVUh5dW1YU2hBUUVVMElzZnJsY1E4SnVjMEpDRlZsaVIxd1V6ZHJMeGU0U3lyLXJDNVBPZlRTcEFSVllUa3Q1cFBuXzJramV6VTA?oc=5",
+      "source": "신아일보",
+      "published_at": "2026-12-20T10:51:32+09:00",
+      "keywords": [
+        "스타트업"
       ]
     },
     {
@@ -431,6 +1612,16 @@
       ]
     },
     {
+      "id": "5b0a6c3d71633547c0773d025f404f12ec69bede",
+      "title": "스타트업",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hd0dxNFVCcXdKRXdoMVZJeGdkdXFGYW45d0k4WWdvT2pQUS04NHhRXzNuNFEyeDlrN0lmbE5XUEd6UHNmYlVRRHFUQTE1eVVBY0lueml3TG8zXzZlVFRB?oc=5",
+      "source": "스타트업데일리",
+      "published_at": "2026-12-20T10:30:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "940730f1faf669facee09267feff1f772d251572",
       "title": "반도체 쏠림 줄어든 ETF 시장…하반기 해외·혼합형 확대",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWDd2SktJSUoxNWh4WVFwa1RTQnhMazcwNkpLZjRGU3d0TVNFM2MwbS1RaFBjSnc2dTh6RHVvMl9kbkhsNmQxTFgybXZTWUpLelptaGZhRWFWdFZRWkZSTE50ZTM?oc=5",
@@ -471,6 +1662,36 @@
       ]
     },
     {
+      "id": "39dbeed6c75b181cfb8ae2ee4188b85353c1edc2",
+      "title": "진주 유망 스타트업 4개사, 4억원 투자유치 성과",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uQWp4aDNUZGRFRTJ5QzdlWUxjdHFsN3YwYnN4Ry1KUWN6YmwtYWJaQzViMnhod0lYaDFCMlgzT3V2dXItUHA1TnBVSFhoTWZjRGQ5MDhncUZZWnFMa3RZMXRoMDUtREY5Rjkw?oc=5",
+      "source": "경남신문",
+      "published_at": "2026-12-20T10:09:43+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "4f50f095798c68e15aa17ca772c451ec28d4726c",
+      "title": "호주 스타트업, ‘脫중국 리튬 정제·수소 현지화’로 글로벌 에너지 공급망 정면 돌파..[3~2]",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93SEV3ZVRrRlItQ19xdUY1d0JjWmJLTWw4eDJaMndQN0ZuVTRYQl9XQjFmemV0OHZJWXl4SkF1WVh4WnlIWC1ZbmQ3aTlQWGQ3eUVtSGFZYjJXRHpCSW5GaXJGS2VZRlV3MUE?oc=5",
+      "source": "https://www.sisaworld.kr/",
+      "published_at": "2026-12-20T10:08:55+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "3663a842dcfbd792e82c06b51a063a0cf8b5cd16",
+      "title": "스타트업을 위한 자원을 확보하고 기회를 확대합니다.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU0d1U052ZlZidjJXWHg1LXNkQjNzNl9ieGFmc0wxV3RnbW1IMWpZVU9oVjJKLVo0V1FRRjI2STIxTkN0c21zVm5BZENISllDS2MtbVJNZk5YVzRObXpZVFBEd0NvLWpTMFoyN054TlMwaHRTeDF1bXpMb3hLWHprTm1UZEhnajRrb3lKcDRVZkxGbEti?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-20T10:07:58+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "5d3809e7ab6c8bc96b7f378019db7b893b45e880",
       "title": "2026년 12월 28일부터 HNX에서 HOSE로 상장 주식 299종 이전:",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMzRxaXNxQzlSb0VHcVpjZkRWUzBQbTlVU0tEOWRhc2N3UGZUY0dPTFRXOUtqYU93NElTU1ZGNkZjRGx0SnlxSmJfbVM4aWNBVmtKc21HcmNpZHY0VXZPUDA2SXNmMU1lMU5vbUJDN0txSVlER1NxTlZQcUp3QkE3dENBM2YxTUYtMHdYRk5hRVQzOVRpWVBR?oc=5",
@@ -478,6 +1699,16 @@
       "published_at": "2026-12-20T10:06:53+09:00",
       "keywords": [
         "주식시장"
+      ]
+    },
+    {
+      "id": "ddec7d334f0d91b7ec89de447f1c848c270014be",
+      "title": "경남 동부권 스타트업 9개사, 핵심 기술 지식재산권 확보 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSczZ5YUw2cDNIanhjWHV0UUdCamY3UzNUQ1RURkMyejFZLWFwbE40dWZLN3J0QkJsSndNTHB5TTh4T25NekZqcE9zeVRFT21XcjYwRmMyelFsYXJWV0lOenEyeUp2Zkp3dTEw?oc=5",
+      "source": "경남신문",
+      "published_at": "2026-12-20T10:06:43+09:00",
+      "keywords": [
+        "스타트업"
       ]
     },
     {
@@ -561,11 +1792,41 @@
       ]
     },
     {
+      "id": "359e81f71fde19afa5bd2a15d186b2a6bc52cf79",
+      "title": "[美 의존 보고서①] 반도체가 연 수출 1조달러 시대…AI 호황에도 깊어진 성장 편중",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZGJHdnM0YzZNbmdFaWVYYUdSY0d3LURZbHNmNXFIdm9QVUFiQUM3SU9TbjhrY0FNUzNMa0ctUGV5S0lndE1SWFI0QUpQZ21KSTdrcXZBWXl0aHBueVBjWWp0dXRJY3dFeFY00gFvQVVfeXFMTjVnaG02X1lOZDVvUm1SWFl4RUM0SERzRk9OTjNGaGo5ekt6bHNnVEhmbi1RREFsZFRrd2MyeTNjb21wUWxSWTM2cUhZVF9HQ3k5OFV6X1FVbGxOX3NheHBVbUlnc0NYSkdCb1NEdENj?oc=5",
+      "source": "투데이신문",
+      "published_at": "2026-12-20T09:52:02+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "f8bc8b58dfcd78a65521e68d739a33449a6896a6",
+      "title": "美·中 AI 격차 불과 6개월…다급해진 앤트로픽, 클로드에 빗장",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByOWxUT1BtVjhtelVjMzVQVUVpNGRzZXRQeEFJOWVfYjNJWjdmQVhRSmdHd1REd2NORmZTaHRhU0QyNjE0Mk02RC1hQ1FzRmx0dlZYdHVOUllRb3VKVmFPb3ZLV1lzbnJ0MVdr?oc=5",
+      "source": "주간조선",
+      "published_at": "2026-12-20T09:41:53+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "71d8decf4d0a98b0427052d1cdd9f798a389777d",
       "title": "경기도 지원 시스템반도체 기업들, 매출 성장·해외 진출 성과",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41U3FWbTJyY3NHM2RrTkFhOTVuTXpCQlhCcUNLY2ppRUp0MW1yb1lyRGNzR0RDTExuaEpnMm9CbWRaODJORjZSY2hnUWpKajNrZkJqeG12NjVMdzhFMHU4Vg?oc=5",
       "source": "뉴시스",
       "published_at": "2026-12-20T09:39:56+09:00",
+      "keywords": [
+        "반도체"
+      ]
+    },
+    {
+      "id": "8937a233c34cf9f40aa184a9843bd87c95a3a1e7",
+      "title": "반도체·조선 출장족 맞춤형 숙소…산단 주변 1주 22만원 가성비 단기임대",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uT1Q2RFJMbWRGZUtzZW9WbFJmWTc5WHNKQ0NtbnhpamdIcEM1MU1TVlRDZC0zMmVFZnNaYjZFZy1zM0hrdlk4VUpVMUVuckw5X0padS1KUmtuT0cyUjRpc1U0ZWxBWWhEXzlnRld4OFRSMzc2VU1tZWw0R2JZMHPSAXNBVV95cUxQOWc4MDMtSFJaZjNPQldHTnVIR1pFblBvUTlNWVE3T3RNVi1IdTFSWHhRQkpBU0RjN1o1QlY1Y3pJLUNleFNpbjZMU2JnWTNJWEZYVHZsOEowYUpRYnlzY3dtRnVjb3VTN1dWY3pVSFVNVXJR?oc=5",
+      "source": "땅집고",
+      "published_at": "2026-12-20T09:39:46+09:00",
       "keywords": [
         "반도체"
       ]
@@ -578,6 +1839,16 @@
       "published_at": "2026-12-20T09:38:58+09:00",
       "keywords": [
         "금리"
+      ]
+    },
+    {
+      "id": "f91f2af96c5502d77f3e8dfaab2b7ae4a3fe9f6e",
+      "title": "1조 벤처펀드 등장…초기 스타트업 모판 고갈 부메랑 우려",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6VDBiNEZDSmtuRDBtNW41SXgxSzZQeUZBQUJjeXh3d2FYWkRsR1FRaDFQUnE1MmoxM2lydUc5bzVGM295ZXFHQmNnQ1VwbHM2SzdjN3pWUHllR0RrZWFUdTV5dEFOZS1L?oc=5",
+      "source": "동행일보",
+      "published_at": "2026-12-20T09:36:00+09:00",
+      "keywords": [
+        "스타트업"
       ]
     },
     {
@@ -621,6 +1892,16 @@
       ]
     },
     {
+      "id": "12a19e635fd79992d900409df3d13c3a4d26e831",
+      "title": "“화석연료보다 싸게”…공기로 선박 연료 뽑는 스타트업 퓨구 [호주, 에너지를 바꾸다]",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwbGVFd0xSaURacktnQzVpOGF1MGdOZlo2QVJVM29ac0J4dTQwdW4wTXRZcjlLYUJmdnktbmpLMWRWTmtUMlR2dkNLYzBYLW9xOGprQW42d18?oc=5",
+      "source": "세계일보",
+      "published_at": "2026-12-20T09:02:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
       "id": "52b1da55fa413571a378aedbc315bc27ea8e3915",
       "title": "[시세] 도지코인(DOGE) 4%대 반등…0.0518달러 넘을까",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PanZqNy1zYlBUUjRublc2enBnbGFIWE9ZRDM4cXpNekp4Nno0dDZ0R0tDMkJYZkhocFNLMzl6cmRqOW1hVXZvTTJn?oc=5",
@@ -659,6 +1940,26 @@
       "published_at": "2026-12-20T09:00:00+09:00",
       "keywords": [
         "주식시장"
+      ]
+    },
+    {
+      "id": "375bc19c25b71fb9c159e33ad1483d9262960f9c",
+      "title": "예탁결제원 'K-Camp', 지역 스타트업 투자유치 누적 1344억원",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yUTAzYTFqTDNyQXE2Tms3dmp0WmUzcUoxZzk4X2NkYkR1aXFxdXpIVWFIMjlieEd5dXk5SWVFS1hpdFFIVTd2dTRudmk3QVAtQnhsQW9XLV8tb0NQeVJobGlDMmc?oc=5",
+      "source": "매일일보",
+      "published_at": "2026-12-20T09:00:00+09:00",
+      "keywords": [
+        "스타트업"
+      ]
+    },
+    {
+      "id": "817b8b75fdd5eb4a34e17fd8a28ef69b8d570816",
+      "title": "경북 일출·일몰 명소 추천…AI가 선정한 해맞이·해넘이 여행지",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EdndjdWxpRmdVWDI0Um90WHZQMkpFV3h4Ti0xZ3duUmVTVl9oVnU2UHRnV08zT1ZNR3pOR0c4SjUxblJUblE?oc=5",
+      "source": "드림저널",
+      "published_at": "2026-12-20T08:59:00+09:00",
+      "keywords": [
+        "생성형 AI"
       ]
     },
     {
@@ -779,6 +2080,16 @@
       "published_at": "2026-12-20T08:21:30+09:00",
       "keywords": [
         "반도체"
+      ]
+    },
+    {
+      "id": "fc8bf1c28432ca9f7d3e616f3d3f09a22cb8c91d",
+      "title": "부산시, 직원들이 직접 만든 AI 행정혁신 성과 공유…업무 방식 바꾼 우수사례 4건 선정",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TLUdwLS1PczNjbXBQb3RDSDVVZlotUEp4TkZkVWhJNlhFQkUwODVfeWsyY3lsQzBhNTRaX3JIdjVmVFlZalducVNtekhCWHdULXNXc05lZ2Z2TWpicHNaZ1JYUkFWaDht?oc=5",
+      "source": "복지TV부울경방송",
+      "published_at": "2026-12-20T08:19:23+09:00",
+      "keywords": [
+        "생성형 AI"
       ]
     },
     {
@@ -1209,6 +2520,16 @@
       "published_at": "2026-12-20T06:00:00+09:00",
       "keywords": [
         "스타트업"
+      ]
+    },
+    {
+      "id": "4fd952cd4fee11c1bbceb9df1c25c61ca3cc8b25",
+      "title": "'노후 준비'라던 부동산 공인중개사..연간 폐업 1만명 시대",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CdUc0bFJfN1BvQmhYSVJ3RWE2ZXpPWHdYV1dXSG5xbVZhRDFXMHBNc09xVE4waEdyc1BMVWltdkJnbmFuTFBtaDVIRFNKZFJfdnk1WDY2Y0JhZHVJSjhuT2tWOV9SN082Y0d0dnhxcVl4Sm1CblVTZmR2YWNieXPSAXNBVV95cUxOcTJNUDFpNTZxeVh5MGY4Z3VLQ2lrazVIcFFlM295SjJ1bWpSWGgtWUZvUXhleUxkZnBxd0otOG83R0EyaUdRNEkzSVlnRG05blRnZTcxYll4S2NQNjY2R0UyeG56b0JpaFhUVnl4bVZuWDlF?oc=5",
+      "source": "땅집고",
+      "published_at": "2026-12-20T06:00:00+09:00",
+      "keywords": [
+        "생성형 AI"
       ]
     },
     {
@@ -1688,1329 +3009,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44QkFic1l6OWlRLWlhZVExU3JmN2VCM2FYWUtHamVhQ3dCdVJYMkdkSG9DZzA4RlZXMDd6bkQ0R05wX04zQ3hGMWNoMHdUWV9maG9NOFVzSDVjSjdsSFNmbmRNWVdTUnZX?oc=5",
       "source": "시사프리즘",
       "published_at": "2026-12-19T20:01:22+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "69c564f1bb56fa9d8ac84e751574d507abfa0b01",
-      "title": "일본 금리 인상, 엔화 강세를 이끌기엔 역부족",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPRVA2OExHX1BNYUdrb0NyYkNZNmpiU1NSaWJUTkxRZ2k0UGNOY25talNVelJFQVpoTmtkSm5xMFVWX29oTkFyNVIxZDc0QUZwNEI0eTBoLVpEb2t3QnMxUjRyUTgycGpWT3d1dnExMG9VSDNManBmS0pjZHAtSWx2Q2NGXy0tRzgyRUVQeTY0UVVHNmtlbDk2Z3I4dU9sWkJDX01xa183QVkyVFJuTy1pTFBBc2Q1eHp0NzEtTDh3czVKdEw4RExVRThSa0Vrd2loODYyOXBNNmZ5dWhtSHYxeFFuVkxpQmE0VE5hWGlvbXAwZW1kTFRYZ2RYb0JUQi10TTVuN0hHdS1GMVVmOW9naGdfVXdSSGE5eWhaRHZLazhBNVNvZm5JcUI2aV9JZVFncW5iOW5Ycw?oc=5",
-      "source": "IDNFinancials",
-      "published_at": "2026-12-19T20:00:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "7eefcf2e3a4a854caa9b76d0c03e83e9c08557eb",
-      "title": "“고정할 걸 그랬나”…변동금리 차주 ‘이자 부담’ 직격타",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNMElXU0c4LUczaV9GVC1JRGhMRWdFOUxLaWQzMWZzb3ZZcTFRWVVhaUQwUk1DRzlNNFRkQUJTTlJSV3lqLWNSdkxGTzZ0QThMLVVOTWVaSHFnQUZNYTdqTTdTcw?oc=5",
-      "source": "에너지경제신문",
-      "published_at": "2026-12-19T19:58:56+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "ef9844ccc1ede1345656d2d38fc4c99aef7edd5d",
-      "title": "뉴욕증시, 인공지능 반도체 주도해 3대 지수 동반 상승…나스닥 4.14%↑",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41MVYzWFhpR19NMW11aS1JX0I5UndZZDRyQU9SMnJncUc4VDBfR2NzcTVQbHBua0hocllqd2MxLXF2b2hWSmQ1cTZtSU9VUndSTGZrV1FwNWF5WFp4UEVTVjFXb1U?oc=5",
-      "source": "베타뉴스",
-      "published_at": "2026-12-19T19:58:32+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "e613cd868d76d6d2687740e013221df6f50badcc",
-      "title": "스타트업 커뮤니티를 위한 자본 유치 및 기회 확대.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT0U5QmdrUFBzWjJwcWdoNWRyT3ROUnhRclJTUDNnUGRUbUtKWUVXNi00Q211Qm9PN2tMN0VKUDNzdk13YWRhQk1yTzh2UjFaREtyVUlld2JmNEY2ZWNBVkRfeEhDWHZiNzQyakF1NURzQldLaWJxTi1aaGR2QVMySzBtWXgtUVpfZWVNT0FqbGU?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-19T19:56:49+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "9427372f0b497726d2109741b55df165d30cd382",
-      "title": "스마트 시티 운영에 집중하는 혁신적인 스타트업들.",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONlZIdG82SjY2T1pGcHExSFlEV3pfY1Atb3dDTGw0MjM1VDJBbDlEZTJROHlIU2QtSGlzcjhLR0RLd2E1MGhDY3ZTSHJOeWZrekpoS1F5bjdtTVQzRTU2RTVQcnAtcHVROExUN0lIM3FURGhGbTVGZG9SMnA0U0JvbS0ybGNTUUJKcURHWTFpMA?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-19T19:41:38+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "085fcdd8e8e861406b13d633537f1259aa844a32",
-      "title": "반도체 공장 화재 확산 막는 비금속 덕트 내화채움 기술 개발",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVW1yM1JLS1NwS0R4ZVVUV205Q000SkpmRWdkdERXamtnWW1qQlRMZEE3a2tOb3NDOXhFQXNpanJiRGVIOWF2R2hpSi1HeWVyYzNSa1lXTGhXVThhTVk4Yk50NA?oc=5",
-      "source": "환경포커스",
-      "published_at": "2026-12-19T19:40:49+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "5fd82ccc60d9a0df0546796abdbc323c0014ee9c",
-      "title": "네이버 D2SF, '신발 제조 특화' AI 스타트업에 세 번째 투자 단행",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14R2hFTlIzOTM1OV9Ba2ktQlhGRVJhWDhoclYzUWQ5d05Wa0tvM29FOVRHbkF0Z0FMQVV3QzZzM0Vybzk3N3R2M0QwNTcxMUtyblBPVTlLTHlhWUxGdUdKR2d0clhmeEdC0gFsQVVfeXFMTlBBYTZmRDVKZnJxZXZ5eEpob3JzRndIb3RFRzVXTVp0cDZZOHlwSWRJb0owb1VGU09wUklHVFdqYk5ubG85WVdUSGExMlpxSGJkQUJ3VlVsd2RhMGNuZ25FUEJEc1cxd2ROTEZ5?oc=5",
-      "source": "AP신문",
-      "published_at": "2026-12-19T19:34:29+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "4a9df8e14fa84f852253519d5b230876eadf0499",
-      "title": "TSMC, 텍사스에 226억 달러 2나노 반도체 공장 짓는다",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAza0o5MGlaY2VaRjFyb1pyMWVJSzJqQlpmczlrMkZTOXIzWWxVeWFWU0xsQm1XSWJvaXJ3UENCam54OWZESnB6UTZIV0hIZEZKdUVGcjNiWGFISFVFaG9nSl9zYjI?oc=5",
-      "source": "베타뉴스",
-      "published_at": "2026-12-19T19:29:33+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "40ec306b69a3a7c20f6406bf8bef495ae1d1b5f3",
-      "title": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 강화…지역과 상생협력",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSktVbTBLTnNPNzQ1VUpjV2NDUmZ5eEdVU3dNTGsxQXFnakptX3ppNWMydGl6YVRUSGwzVld3R3FHenJVbU1JR2lxVHNHTWpNZkwxWl9HSVY5aV9KYmh0dHgwS3M1SG84bG9z?oc=5",
-      "source": "파이낸셜신문",
-      "published_at": "2026-12-19T19:08:48+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "a8f1198cd8fe330086d42f6376355c4a415e64e7",
-      "title": "[금리·물가 예측] 러시아 ‘인하 문’ 닫았다…2월 동결 65%, 7%p↑",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uM1FXamlSR1ZsYUlsTF9NMFpOZllqRnZKWVdzMUVhS0pQV3Qyem9HNXNGYnZ5dXQ0Z1BwaXJ3OEZYS2hRVkFSLWFB?oc=5",
-      "source": "코인리더스",
-      "published_at": "2026-12-19T19:04:19+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "0e71c593a461a0c5097f007e03c7b18a7cbe6cfb",
-      "title": "용인 반도체, 충주댐이라는 수자원 기반",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aQkdBa2tuSGZCaFJFQmh1c3lpelhHY1YzRmJmSFlSZkMtWXFwcUJQSUxRdlJUZU94S3cyRkRqSG1rM1hNUjJKbjI4aWFpbGVXcHFic2QyejNYbUhPNFFPZ1gxRWNrXzJ4?oc=5",
-      "source": "광교신문",
-      "published_at": "2026-12-19T19:03:24+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "4ab1956dbd561738be8db34b8ee1f19041e388e2",
-      "title": "[이슈전망] 반도체·기계수주 증가…내년 설비투자 전망은",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aWlRDSGhCRjQzemNnQUk2MVp1Z3JnRktHODNUcDU4WEF4OXpEZGNkd2lRSklCZXVJMzAwbzB2elhKMUhmRy1IV3VSbVNYVE5kZFhHaG9pRWtlQmJFVVlraldYd1E2eE1BNDVPWA?oc=5",
-      "source": "데이터포커스",
-      "published_at": "2026-12-19T18:54:36+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "e10b4f4088ee4bbef7673702e340a7ea46618004",
-      "title": "경기도민 16만 명 AI 배웠다…AI디지털배움터, 스마트폰부터 자동화까지!",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pZzdNQXNtcDlsVnByN0trOTlqLWJJamZjbG1DU3ZjQy1UeGZBRHdJcFdralFuZHBteTlYMVRwOHl0XzlxSXVNMnFn?oc=5",
-      "source": "뉴스N연합",
-      "published_at": "2026-12-19T18:43:05+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "a561f6efe2fcad39db573368918d2ac9f8643b16",
-      "title": "삼성·SK 240조 대미 반도체 투자…한미 무역 불균형 해소 카드로",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPQ1JmQW1mR0xLVTNPd3JlNENtTnY2U0NESFZ4ejNrN0tuMDd4UEN1SXlkQ0R5anNGVGFTR1Z3SEg5bWc2aVoxX3JuZ1JzMUdDZ0lUWGVlcEMyOEVKQWI2MG1ELWx5U1Jq?oc=5",
-      "source": "www.ebn.co.kr",
-      "published_at": "2026-12-19T18:31:12+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "21fba248586082a4aaa83ae8a57a5336fab77871",
-      "title": "바닥 매수 기회가 왔나요? 뱅크 오브 아메리카: 전 세계 주식 시장의 폭이 역매수...",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zSUhZVmNBeDhZc2tQUGF5cUlqWFg4dXZZSHgtc0YzekNFazhvaTZIcDlaeE5PT0tlUHdPTFdkYzNiUUhqM0Jidnl0MHBuTTgzb1J5eWY5TnBnRnc?oc=5",
-      "source": "ChainCatcher",
-      "published_at": "2026-12-19T18:21:36+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "264cff554048e74da8e614f6592465942e2c3d44",
-      "title": "경북전문대, 영주세무서 직원 대상 생성형 AI 실무교육 진행",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WDI2eXFqeTJTRWZmaWVFbU0xaEpJZ0NVTXBSaThKeS13elFJdDNZNjJ0UFY3WEZmTjc0UlY5V2dMeHNGT0hHLU5zcXEyOTBTSDllMFJn?oc=5",
-      "source": "헤럴드경제",
-      "published_at": "2026-12-19T18:20:04+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "633235e9dd183b87b3ec7e892ff935cbfe232ce9",
-      "title": "[모덱서스 M&A] 19조 빅딜에도 두둑한 200조 곳간…반도체 빅딜 나설까 : 네이버 블로그",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORjhHejZWazl1THBuZ2hOYnNsRVdscmFBdjFQTXFXRk0tQUhydWxiTk1sZVhIRTFBNHFsYnZYSjJFSEFsNGxpTEdWS1IzekNZR0doMWJ4dVZ6cmdCdm5jNzhQZ1FwZlBHcXgtSXRKM08zQU1OTWJlVEJ4SmlHRFlQRXROS2s3dGNOZjFrMHlCRQ?oc=5",
-      "source": "Naver Blog",
-      "published_at": "2026-12-19T18:12:52+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "06da01026d8a9aff901633d3c6f6a1de45f42cd3",
-      "title": "관세 장벽이 해소되면서 주식 시장에 새로운 기회가 열렸습니다.",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVgwM0llZXY3ZFNHd1gxYkpPNi1rWTNGSHd3Q0VHVXJxTHMtNEJ3b25lS0ktaDUyRDZjMUF5MmVBMWtMTGVaQlZDRTRJTWRKMDdQR2U1RzJQalN1amR6UHBxbHI4OUEwSC1xc3NBcnRUc2RieEdVa3dmQU1xVTFQUzlIQTFYS1FleVZXdEdB?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-19T18:12:49+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "fcc604d6dd1495e03165e94c29ec1b5c3e8fb88b",
-      "title": "[주식핵심 체크포인트] 점점 상승속도는 빨라질 것 (feat, 주말시장점검)",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcXVDNXBSTmtEVjY2SXpaZHU1VVJsTVZhOGxvdTYyTGJYYzVTOEEzUk5hbmRGT1AtUXc2eUp6ZVhtWVpOU09uYmFZU3ltUGdqalNueWtxX0xXaEV0MFMtX2Z3M1hadTZwTHlDc0lQY3BySy1yZUZCWVVtQU1zOVZodmdPbG9QUQ?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "published_at": "2026-12-19T18:12:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "0949b58606070cd2e629876377fd2cb526a4c4c3",
-      "title": "[모덱서스 M&A] 삼성의 반도체 빅딜…텐스토렌트·엘리얀·아비세나 주목 : 네이버 블로그",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa2U3MlFzeWc3WW9nYVZrWHFYYUtJTzlOdHN5NFh6NE1BNVZpYy1BQkdqc3JyQWdIR21UUVlBVUMxdEhUZ1VpRzJuNTh6RTJlc211YmZlN2VnSlRwUGVoZVhwVWFROWlZRVEtcEV2RWJ4Wl8tNWVEZUhIcmFKeGpFTFl4VTNxUjJ4cEl1VDI1RQ?oc=5",
-      "source": "Naver Blog",
-      "published_at": "2026-12-19T18:10:54+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "44840bedb4bcc1fa1f1131a2c9b8eb4843836e60",
-      "title": "[한미정상회담] 미국 측 ‘무역적자’ 문제에 방점…청와대 “반도체·미국산 에너지 구매 등 폭넓게 논의”",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41ZUFhczEwU0JTU1NXR3QyMDVyZmkxMEM4RGs0TVdxZndwa2hTS3RITUJGa0dsZFB5U1RYb2lTV1hPb0dnT01FcjFqcUs3Sm9GMGpab3JmLUZYb3JkY05DYjFESWtqX2s?oc=5",
-      "source": "강원도민일보",
-      "published_at": "2026-12-19T18:09:10+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "ce591528d74036b7184090548d879ce66574f628",
-      "title": "AI전력망 게임체인저 ‘반도체변압기’…LS일렉, 美서 기술특허 받았다",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yd3VfSTd0M0NHaTNVbEtQLWhUYVJIeEQzRGNidnVDRUo4RVNPNHlpQzg1TEpIZUVpNmFRTXNVbDVwRnFlYi14WS02bG9SUzg0TUxwck13?oc=5",
-      "source": "매일경제",
-      "published_at": "2026-12-19T17:56:31+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "8ac9e4a9bab1a9b8601c0eae95bbc0b483144401",
-      "title": "[통신] LG유플러스, 이동형 IPTV 'U+tv 스탠드' 출시…KT 스튜디오지니, 구글과 영화·드라마 생성형 AI 적용…KT, 책임감 있는 AI 리포트 발간",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4RkFoa0NBbUt6Y0x2aFoyU1FSSUhteTdlMFJMUzNjbXc4Z19MdWltLVJSa3R0YnFrOTUyeHpxU21tN1NsLXM0M18ydGU5bWpqUGs0RlU1dUpyZTNuWi1rMl84RXgxdGRWR1BYZ2p6OXpkQQ?oc=5",
-      "source": "웹이코노미",
-      "published_at": "2026-12-19T17:49:46+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "76e356c86cf1a78c0e101067df8f0d1b1e319b68",
-      "title": "“금리 인상은 바보짓”이라던 다카이치 4차례나 인상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVlo4M1FvMkpjWk1wMC14N0JRaFdFOGhHZ1VSMGZPb25lQmNiQjgxRkVxQ2o3VDFsU3RQOUxMeG1yU0NDY1NlQXVJaFFhemJka1l5RElKN29kcjlrNlNtTkR5SDNvS2llcEhacA?oc=5",
-      "source": "세상을 바꾸는 시민언론 민들레",
-      "published_at": "2026-12-19T17:45:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "2f7c327394a9d11941a1682305c98815f6f2af32",
-      "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hV0RXYkFmWEhxMFZlVWphQWU2MnZwUU5yZDhLMXFGb3lUa1hLY1l1b2ktdW42WVFrTVktSnB6bDZzNmppR3RlU2ZKZDhwZw?oc=5",
-      "source": "전자신문",
-      "published_at": "2026-12-19T17:40:18+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "543fa5157d2d43b98c897ca78886536436081b93",
-      "title": "2027년 원/달러화 1,300원 내외에서 안정적 흐름... 한은 기준금리 3.5%",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ST3g1RnNLcUlJYURLQkRTcWtLZVpVQXVGaVNEU0IyQ1hINVFMQWw5N29QcUF4bzc1aFF0V19LbjRCSXJRQmlOQWhuRkp1UXV5SjZOZVRXSUk4NHFfS045djNR?oc=5",
-      "source": "CNC NEWS",
-      "published_at": "2026-12-19T17:26:18+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "e8609e5667c2f38e1ab2c43d3f44b7a6b26221f4",
-      "title": "급락장 반등, 주도주 교체 주목…반도체, 낙폭 과대 업종 ‘가능성’",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNldLanpkZlNqV3dSRGJaRGNhQ3dyd18weVZSdEd6bXlfcmlRa0hIMFMtNXB2UVFEekxMZlFSQXQ2YVhYSWd3YVphcGt4SXhhTEZlUzlVbk5MTllROWszMjhBUDVSNXNlT1HSAW5BVV95cUxNTnd5eDZjakpsQmhIQlE3YXotQW56dTlDTm5SSkdWT3NXN25YMUltX0t0QXowcE8xWVZhRVNBUEVHb1BHdWhqZUtQTHhxei1RT09LVkNMckRXekx1aUU5S3VnVGdTWkxPM1Byb0Zhdw?oc=5",
-      "source": "파이낸셜투데이",
-      "published_at": "2026-12-19T17:13:32+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "3009fa0d302385a960b40a21d5123c6b761bd6b6",
-      "title": "커닝도 AI 시대…연세대 편입시험서 2명 부정행위 의혹",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VQ2R3VmhVU0hTNk1EMExlWmdibjgyQVozc2ZLMDczUEN6VDNwM3p2NGZXUmpOQnI4RUF1Q0xwcmhHdDN5V0dMRURhdDRma1Z2ZVRSakNpVzZOQU15SVl5c0hMU1pmaDVJTUE?oc=5",
-      "source": "OBC 뉴스",
-      "published_at": "2026-12-19T17:12:35+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "05e3d3d74e9a69375ad2f301f85338e7549b8c3c",
-      "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LQi02NldzWXUzODdNY1Y3VXI1djVRM0hlVUY3clZtR2VjQUs3OS1vckRKRHZhTW9XeG45QTEtX2UyLXhqM25WZHk1d3BNdw?oc=5",
-      "source": "한국IT산업뉴스",
-      "published_at": "2026-12-19T17:10:24+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "40362fcdbfc481c8d648fbe9b99bad9a52cc7927",
-      "title": "김포미디어아트센터, AI로 만든 시민 미디어아트 14편…아트센터 외벽 빛으로 물들였다",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9raV9TamtOOFBtalNOWDRuekpfS3M5R2o2cldYalc2LVNIVFh4bzUzaVNBc2x3M3lHekNPcDJDS3ZqM1gwX01JcktmelhndENIZ2o1MncwOWUzTC1ZcURpY3RhaDNnTVZ0am5tX2I0NVg?oc=5",
-      "source": "케이트렌디뉴스",
-      "published_at": "2026-12-19T17:05:39+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "8167f771681033719dd97bbcdd259004ef2d1c83",
-      "title": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
-      "source": "한겨레",
-      "published_at": "2026-12-19T16:52:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "2b084b5f8df46b90b5335349932198ac28ff148d",
-      "title": "스타트업을 위한 적절한 지원 정책을 설계해야 합니다.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd3NqeWhQXy01VWE1bWtraklkREd1YmNNbGpWSDBzdGVwZER3cko3RktYdlpwTmhyekdxdXI0eVF3eXFRVXlDbFg1T1d6YzZNMi1OSF9VTG1PcXBmUVRaSjh1emVpby1QMUUycms3b0ZpUnBWaUE1QVpkVlNMTU1FWl9LblFYV0JWYWNtbHl4WWRDamdOaWRj?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-19T16:43:20+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "33d4f8cbaf0ff0f7f7bac6ed0f0fe32ecc381723",
-      "title": "스타트업 10개사 IR 투어…투자사 15개사 참여",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oMnNMUlI5ZU9sZFY1eklDYUdodHg2ZUV4cV9sYUU3UU1EOFlBZktnb0d6WHZaZ1ZDZjdkREZLaXUzRVVRQzNvRjZwbXJBa3NXZjhWZjRvQ21lUHFIZDJPU0tMbXc2RHlOa1lMTDJn?oc=5",
-      "source": "https://www.newfilenews.com/",
-      "published_at": "2026-12-19T16:37:40+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "2c7c93010ec9d1740cb0321316171d4cb323622c",
-      "title": "AI가 키운 '디지털 출처 증명' 시장…2033년 22조원으로 커진다",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SVmtwVTc5NFVMUzB3QWdWdUVLWU5Ka2NaQXI4R21Tc2hjNHFFQmpieUZDTEcyUlhDdFhvaFhvVnVmQUt3RlFyY2xJdmxYQQ?oc=5",
-      "source": "전자신문",
-      "published_at": "2026-12-19T16:34:41+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "e2cfecec93d90e2d506f7355a7ee2c521e89fc0d",
-      "title": "용인특례시의회 '스타트업 101Ⅲ', 출산·양육 지원정책 발굴",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WdFd4RUdTN0FnZ19VUnppVlhzcXREVGxKYzlOSVN1NkVIckZBN1RreF9KVENSTXFtZFlDYmxUMTFsLTNDRW0wUnpjMWFNRm83R2pBU3ljN1ppUUY3ZTkyeA?oc=5",
-      "source": "메트로신문",
-      "published_at": "2026-12-19T16:30:38+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "40bfdde867ed65641862ef07b0df1531e05badcd",
-      "title": "美 SEC, 21년 만에 '최우선호가 보호' 폐지…\"토큰화 수혜 기대\"",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBURUNFQTVlVlFXMDVwRXZLY2x6dURnSnRtTk5hNGIxdHM3TDZramVmb2xLaGMycHlGWllGeVZYTVZkM1pMbElhX0JxRzlnd0hG?oc=5",
-      "source": "블루밍비트",
-      "published_at": "2026-12-19T16:25:20+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "8bde39adae57c7a9ac59cc9c3ba115881c716954",
-      "title": "엔비디아 반도체 100개 中에 빼돌려…대만 폭스콘 자회사 직원 12명 구속",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tU1dzcEVielctVHdyTzdTMFMtUzV2ZkZEWkpydUNDMi1ocU5hQXdlRzZwellZTXpZalBacG9xWXpSWTR4dXlYbU51UngzSE5kVXBOZUl4QUhpeHUzZWc?oc=5",
-      "source": "뉴스1",
-      "published_at": "2026-12-19T16:19:10+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "017f1e9998d300d007a819b596cf9c317a69fb98",
-      "title": "‘외국인 왜 이러나’...올해 韓 증시 260조 순매도, 작년 22배",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PLXNxS1hxejEtelJhVlRINk5LSUt0WERidnBMdjR3TDJfSm5xMmdQaEhMSlZUZnY1a1VBejY4Q3VRMDJtMW5QazVCeEhNYU0zX282NzJYbmZBNUIzOF9iTks1a2NTY01ETFHSAW5BVV95cUxNR2lST3cwU1RQbEN6UU1oUVdveUxIWW9DekFMWGRsNENYSTRRSE9fS2VkVGxGejhvbHZXZlV1Vl9LQUVIUTFLM0ZEa0RieXpvS3FGOXBQc0N5SUxLOURjdjVxX3pmWVV5a3JpcFRXUQ?oc=5",
-      "source": "파이낸스뉴스 I 파이낸스뉴스TV",
-      "published_at": "2026-12-19T16:10:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "9ebc1e530f4def6dc4efc4d08195b5077695a9f8",
-      "title": "대만 AI 기업 자금조달 호황, 2027년 리스크 커진다",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZbWZwRmNfQlVkb3BCaFFXbGJzZGNQdS1uUWdCZURMc3VETExJZElIMmZ0b0RacDZ4eDFBbFZUMlhZOWY2OE9kZnE3QlhmVkhrcnpuZFhSTlZSUVktSnBMS3ZSWWNNb1Q4Tk44OFZZWFg?oc=5",
-      "source": "Investing.com 한국어",
-      "published_at": "2026-12-19T16:10:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "f63d3c81e8b2d31a68ff1e20ad519c1cbafdbf24",
-      "title": "[한미정상회담] 靑 \"美 무역적자 해소에 반도체 신규 투자·에너지 구매 제시\"",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZRUJhUUhyQWp2eWNhZ0hVVk52STU3NTlDT1ZzNFNVaTI1cUlxNUpLNXk5TUlDbXA1dVVZR3N0Q2o3SDJXM2tiSUt2bDhSdkRSM0dNWHBBbFA5b0xZVk5jUHE5Sko2TG5iNlFsSk53?oc=5",
-      "source": "폴리뉴스 Polinews",
-      "published_at": "2026-12-19T15:55:50+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "01376546b45d618925cb98e1b9a6ba38e716063a",
-      "title": "\"새 스마트폰에 중고 반도체가?\"…메모리 품귀에 달라지는 제조 전략",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WakJwQi1BM2JRT0YyUGpnUzhodjdOZmttWkxhRU9aY1F3TWt5al9GN2JjdEpxVFZuNnRXWlVzWXFTaW90amxQNE9PZ200b0ZtTFltTWh5M3BDMVp2TmFPSDJnWG4?oc=5",
-      "source": "디지털데일리",
-      "published_at": "2026-12-19T15:49:10+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "29afe27414ba6fd368bae8c9b438e68517c991de",
-      "title": "트럼프, 900억달러 적자 정조준…한국, 'LNG·반도체' 카드 정면 돌파(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KZzBGb29mX3YxRE8wTkp5NDNsaWJmOHpheVRZWWJCNU12dC1EVm1PaGxXSHNxdGVEMGhKUFYtRWNwUURGWGZXN0VZR2c2TnJRdGltVlU3MXZQbC1NYjdhLQ?oc=5",
-      "source": "뉴스토마토",
-      "published_at": "2026-12-19T15:43:39+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "43651050aab530eabcad3ac3a721db13b16c89c5",
-      "title": "텍사스인스트루먼트 사흘 새 9.7% 올랐다…아날로그 반도체 강세",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84OXVlRUpPczFRLWFWVXA3aXRwN0NxczE4dDJpZEw3bXp2dXNKa2hwaEt5LU5jeHJPczlObEh6cGxNNExZTFl0cFUtWkFDRVo2cm4tcWZhWnRQR1NhTDVVMkxUbjBQX2c?oc=5",
-      "source": "제민일보",
-      "published_at": "2026-12-19T15:31:39+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "bfd136d1ebd443b2ba70a2554b249e54ed0ac42e",
-      "title": "트럼프 무역적자 압박, 왜?…靑 \"투자·에너지·반도체로 대처\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdE9kdU1IakFfWl9EUEE3R0hZaWYwc3NEa3ZsRkVOd2NIcjQzM1lNWXIyRnhQbkpmV003bFZ5aDJxOVpJcnExdXRTNjFhZGU4WFVGSnEySEdoUE05ckZUMUtkMnd0bzJZdkdFeNIBckFVX3lxTFBvOTVGakNFQmlBbGczYlBaQmw1d2xuaEdmVWFHM3V5SGFTWUtuczJNUzIweEZpZnBhSjRVTXdtajZ4dDVhS04ydkdkRmJhWnF3c1ByTXRpa1BzVzNsQUNmWkV1VmZ1YXJQZE1UcHdZQWVrdw?oc=5",
-      "source": "머니투데이",
-      "published_at": "2026-12-19T15:25:06+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "b2d8f034328ec4174c022908a195d8d0911fe885",
-      "title": "[GS샵]상품 10만 개를 AI 검색용으로 다시 썼다… 생성형 엔진 최적화(GEO) 실증으로 검색 노출 최대 3.9배",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPaTZaclZXRFBxZER6bWppcmk1RVJhdXczdDBpVmpBWF8wQ3hyYWlnSVdncnQ2bEZyMVhhTXd4QmloSXJMQXJHanFSN3Y0ak1nZTlRdmZlRWFZazFTYnRsM2hCWEhGMWdXSXZ4SUNZd0UzSC1MQ0NubXd2UUhESUljTXhGbEFBRkdHZ0Q5ZXd5cENsN25GYm00Z1N2ek15ZUlQQXJlaG1sOTAxYmlvOVppNlQzSl9STzNDdW5uSS1LSTBleEZVYm5GR09HWGcybnZHM29Bb1lKWlJtN09FNWF1VjBRSVpYVF9PQnNGV2o3WnNhNHNvSmZLZUxtOVh5aWpQSzg2cHU3QXQ3TkZqZjhBZjB1cnN2MUtoLXVsSmxwdF90Q2E0YjRsZlNCQlg?oc=5",
-      "source": "https://aimkt.biz/",
-      "published_at": "2026-12-19T15:14:04+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "c1dffc999dc0a5d4648e6204975b7b29f8d76251",
-      "title": "마러라고서 숙제 받은 李대통령…트럼프, 반도체發 무역적자 해소 요구",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SbGd3eFgyblFSYXdwYmh6LWJQcm9rNVlCREF5Sk1xZnQtNVZjVnhieGtHaF8wZlJLMzFHSFNTRE9LNDZRakxKOVhzQ3hYUHJkWFh2T3R3?oc=5",
-      "source": "매일경제",
-      "published_at": "2026-12-19T15:13:51+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "dd211db99226f3c1345e2f931d78c298278b026d",
-      "title": "바이낸스 해킹 배후에 北 ‘가짜 스타트업’… 마이마이 통해 엔지니어 접근",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OMnZHT0RfWlZPemU2TWhXa2hTc2hlc0dlajFEWldyU1Bqa0Fyc1J1ZU9LY2psTjVrbVBfWEJ3cjAxSEdpc3U2M25iMmwtNlFYZmVwbnhfc0luMkd2Nnc4YzMtcTdVRVhmdkE?oc=5",
-      "source": "천지일보",
-      "published_at": "2026-12-19T15:07:27+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "26dabd372f54b15bcd92108a9062bc77fe2e3c11",
-      "title": "[기획③] 상상이 가능한 도시, 전남광주…반도체 그 이상을 열어갈 도시",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNYk1wRW04MFdXVm5yd3pLbXptaGowekU1MnJHaUFybFFmTVRVOWFOYU4zV1hWdnZBWHdZWjJ2LWFGa0pnUEdGSFR3MmVyYVJteE5NVC1WQkVRY2ZuaUMxbUpTb0N6aXA4Z0kyQVp3?oc=5",
-      "source": "뉴스후플러스",
-      "published_at": "2026-12-19T15:00:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "ed762ffd00c33b18d47089e0ef89348cda3f89cf",
-      "title": "한미반도체, 사회단체 12곳에 1.3억원 기부",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CR05qd2EwczJFMHdTYzBvT2VMTzh2cXppcWd2VEN5c196ZDdLaDJveTVZTFZGNmNZTXRGekdPX1pKcjdtVzlxWE1KNXhvTDhZYU1sSFhtM2I5X2R3bVRnMktsZXUyZw?oc=5",
-      "source": "디일렉",
-      "published_at": "2026-12-19T14:57:25+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "635b1433b53971e509d7256ebf49787867207bf7",
-      "title": "앰코, 송도에 반도체 테스트동 준공",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMHpLbmF3bDVsVWZhdmlQVzU0TTNkR2V5YzZIcjZzYmx2RVprTEFONmJXQkRaQWtkc3BpeGVUZlBDRWhNcF82a3V0UE82ZGlBMk1qTkpnTVMwVnNzZEFhLWhXVmh3dw?oc=5",
-      "source": "디일렉",
-      "published_at": "2026-12-19T14:56:39+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "fc7bd8e2aff46e16bb6a049a73833da5e653046a",
-      "title": "[서학개미 레이더] 미 반도체 주간 11% 뛸 때 코스피는 제자리걸음",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGdEZXYW94blVTN2pIMklndUxlWnAxa1FZU3B2cWdNZ09yMERSWTNKTGdKV3oxVl9WWVBXQVFoVGk3c25xTlI0RVNn?oc=5",
-      "source": "코인리더스",
-      "published_at": "2026-12-19T14:46:34+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "cd7cb7b38ee9c6b66c1fbb1fa0d8a8252f610a3a",
-      "title": "美, 엔비디아 AI 반도체 중국 우회 유출 차단…해외 기업·기관 47곳 블랙리스트에 추가",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBickpQX1FtQk00RjlMLWJURFNUYkJRbTUtcmoyRFllZ3M1cUJnczVqblNOS3dvWXZrZURFN1cwUlc5WkZLbmJzSEhNOF9IUmZVUFFVOGZWZ2RGVmk1VWxjSVdpTTdUamhVNUUzVw?oc=5",
-      "source": "프리진경제",
-      "published_at": "2026-12-19T14:42:15+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "483d6e6b2cf31ea897a42d412a04c42e752b9366",
-      "title": "靑 \"트럼프, '900억弗' 무역적자 언급…반도체·에너지·투자 이행으로 대응키로\"",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVWxoWjZnajRkbTVQbjk2a19zUXNDS2FWeDBRZEI0bUNXVjMwSWl0TnhnZ2xKQlBOenJReHpEQks5ZUo3SG5TV1FYNlY0N2lpX0dFWWZnWE5JUUxV?oc=5",
-      "source": "뉴스핌",
-      "published_at": "2026-12-19T14:41:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "f605d579fd2fe389afe4684763b513d327b319af",
-      "title": "코스피 23% 폭락할 때 수익률 243% 대박…대학생 투자왕 비결은[부꾸미]",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBadFZBYkpIQ3hha094OUliLW00VEFKd1JBclRzQk04Smp1WUU0eFlTNW1rNUNyMmtUTC12NmFVQV9uUFhPaHpBZ0dsVmgxSi0wY1BmcTJLc1R1dFdPeldKekFBRENQYlFL0gFuQVVfeXFMUHRHODgwU3kwQXpUOEY0Z1o5Y1oxOVJ1Y2lscWZjTWpBSWRGSVZ4TkZDdGpkUE84dEltYTNUVVh5dGZEVno4RXdRS0NZWjlpZ2plamlGb285ZHpVVV8wTWNsRGo1ZUdrSDlIaXJldmc?oc=5",
-      "source": "머니투데이",
-      "published_at": "2026-12-19T14:30:36+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "f7acf8b25c662d68c9e8c81f1b0e54238577639d",
-      "title": "AI 인프라·글로벌 반도체 등 ETF 8종 상장...투자 선택지 확대",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56TnhUeldHZW5DVFJGN3FnZ01UR25teUwtYWJQS3FJc3R5eWpjcVNaNkFYSkpCRTFfdEprb1ZmM2tmTW42N1pHalJHVjJIVlZJM0pDV0hJWG5VVVRWQzN3d3UtNTh5RWRCMVHSAW5BVV95cUxQYncxa1FiWmxTNFVheUxYREZwSDVlTkNBNDBFSTZoeUFQTVhKaU5CYTNfT2dHSHpfeUVIQnhEUmNfbm1fTXVpXzJPaEs0MjBJRkpyMnotakZEczVPYnJVRm42Y09rekVTVXpIcHAzUQ?oc=5",
-      "source": "파이낸스뉴스 I 파이낸스뉴스TV",
-      "published_at": "2026-12-19T14:28:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "06562be7472969c1377314700e9433601312bea1",
-      "title": "브로드컴, 4거래일 연속 상승…AI 반도체 성장성과 주가 반등 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUy1tZ1J6UjA0T3ZmMUNuR0ZoM1dCMmszRi1hUkhXbHI3eXJ1bjNVaU5JZVlELXRoVEpibWZIY2twbDNCLTc2RlZiNUFnSmp2SWVxbklMT29Fd05VLVlzdjdPejdZU00?oc=5",
-      "source": "제민일보",
-      "published_at": "2026-12-19T14:26:30+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "af3ce9f8d0afb943549484d7b308f22362cddba7",
-      "title": "송도 앰코 새 테스트동 준공…고성능 반도체 2027년 양산 목표",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Jc1hWZHVCS29ISV9DSTFCa3NKbUstWEYtRmJBMGlCb05fR2dWeHI4aHQ2R0pNUE51U3g3WEdYYmlkYmJNdGpnLXo5Mlg4SWxKRWxlRXUySm9sOFE1Z0xfSUVzcWk0Y0E?oc=5",
-      "source": "인천게릴라뉴스",
-      "published_at": "2026-12-19T14:25:57+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "58c77bfb44ca8225cfcb53a713afe8f8c050708f",
-      "title": "임문영 의원, ’Made in 광주’ 간담회 개최… 국산 AI 반도체·서버 기업 유치·육성 추진",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYjhJb3dnWklzTm1PTE9EajB5dkE1dWZkeF9XZkQ2N2JjY1R0M2gzMTg3OGZyZHUwRlIxNGdTai1GbXd2aUpxYW5yNlJBM2dmamdKeTQ3RjFLWmNrZU1oNXd5WndyQjlzTkhv?oc=5",
-      "source": "FA저널",
-      "published_at": "2026-12-19T14:20:53+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "0d89d7bc71f17f57b4b398fbe52be34c74c15dc8",
-      "title": "日 반도체, 확장서 '속도 조절'로…히로시마 팹 채용 절반으로 축소",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQekY2blFPU0syTWprVmx6aVhvSktQRW82NzByaldwOER6MDhTWVptWWpsUy1NQ0JkUWR1Z1BCMjBHMG1vR0JvUW9Ta211UQ?oc=5",
-      "source": "전자신문",
-      "published_at": "2026-12-19T14:18:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "2fbcbc4a39b2e7ea95e2df3952ccca709722c767",
-      "title": "[2026 증시 실록] 3월호 국내편 | 하루 12% 폭락·이튿날 9% 반등…중동 충격에 멈춰선 코스피",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51OFJUSVpYZlN1X2ppMW5vdlVIbEpwanFHQzZrWGZPdWJ4MDdyTW0yT3IySVNfMFhCWk1aNklMTzY5ZXFLTUVnNXUwTEU1Y3U2RmxzYmlXNjB6b1dmYUdaYQ?oc=5",
-      "source": "https://www.theconnectmoney.com/",
-      "published_at": "2026-12-19T14:15:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "5b8526c9fa1311dbfad874c28edeb35ae1c33378",
-      "title": "\"핵융합은 20년 늦었다\"…헬리온, 발전기 양산 승부",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtQm9QREJOMWxnSWkwTUE3Sy1LRXF1U2Qtd3l5ZkxzajBlSnRQVWVrNTRGd2lWTzNlNVY1Z3N0aGxzazlzWDZaYlo1Z0hUdU0zNGh2a091LTBVSTA5bzNERl81VUZ4d05sUTc2VQ?oc=5",
-      "source": "머니앤로",
-      "published_at": "2026-12-19T14:10:00+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "574e4383e0418294403ff461160aa4b00298ea15",
-      "title": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾는다",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5",
-      "source": "디지털데일리",
-      "published_at": "2026-12-19T14:00:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "d784f458badbe342691a71bc40066bed0a64cb29",
-      "title": "일본은행, 정책금리 1.5%로 인상…37년 만에 연 세 차례 금리 인상",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBENEw0MHpIOW94b0FfampsS0dCMHZDY1g1MWdrOWVJXzcyRnd6bWlpLXJocV9EdVhpajc3WXA4N2RQQUw3NVRKSnFZRnlvNkNSeDdsa2g3akJCd19PM3doY1JGUFN1M2pUWUlMVg?oc=5",
-      "source": "프리진경제",
-      "published_at": "2026-12-19T13:59:40+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "93f08daa3f0bf6b5f04bd988c3951307e5e8290d",
-      "title": "트럼프 '900억달러 무역적자' 압박…韓, 반도체 투자·美 에너지 구매로 대응",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IMDMzMVJJdkhYdXoxZlV5MHExR3hpejBfUmRNSEM1T3dTVk1CQmdrNTJNOVhCeVZMX1J5aWpmODk1M2ZhaFRhV2FqRWVUSUpLUkNiOQ?oc=5",
-      "source": "이투데이",
-      "published_at": "2026-12-19T13:59:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "f6f406b43031dfaae50856a0d7928e43a682ed80",
-      "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUjdHamFJTEJOVFVLTFNKMVlLQVAxT3hEUjQtUnhaV0ZVY3p1WEF3ekQ0YzVYeUFEdW01VjUzUDlOS1QtR05tMnJQeVpQQWNua2VfVGN1MjZiODNPdDQzTWk0WndpSU9Cdll1RtIBckFVX3lxTFB3bVhSTkoxd0pEekZPV1BHTmFHdm5YaVd5bU5HdWljT0JZWGxsdzZxbHV5anpGazVmR2dsbExhaWMzaG9kSVlPc2VzQlBKWTNsNEU5MnUwQVpEaG9NLXB1QjNUWFk1ZXhwLWVHSENqVkdsdw?oc=5",
-      "source": "머니투데이",
-      "published_at": "2026-12-19T13:55:30+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "d99b986fb12345809d0cc71d46bbe740a69fc927",
-      "title": "시장 기준 높이기: 장기 투자 유치의 '필수 조건'.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tTUJzSmJhQVc3d0dkS0ZIQ01xLTZCcTBicVJ5cE1kMHlRTXhuU2VtZ3lpSExxWGNwOGY3ZG1GY21JbDBqVVRvb05Jalh1clFsMVIxVWRzbkJPSVpZMFh4WmR4V0dfWlF0SFNGUG92SG1IamdiS1pOdGllU21qZw?oc=5",
-      "source": "Vietnam.vn",
-      "published_at": "2026-12-19T13:54:08+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "c93982a6da1099e2d8dad4b501117dd876d1f7e6",
-      "title": "‘中 밀수출 허점’이 반도체지수를 21% 띄웠다 [트럼프 스톡커]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RV0xHZWdIeDU0R0VnQzlLcjQzYy1GZktVZGhsLV91M2lLdmItdFh5eng2bmxNRW9lTlFmb1JObzYxREVjMUdENWUwQUI3ekNtZXfSAVNBVV95cUxQVUVudUZZa2JxN2xBaTZCbkFDTGM2VGwtWHdHV2d3MjYyUHRxZEZ4WS1hZEdqVFRrQVR5WklMVUhYSkllTk5VQTlBNDhITG9DdXc4VQ?oc=5",
-      "source": "서울경제",
-      "published_at": "2026-12-19T13:50:44+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "13d9706214ec6cd964ac098797a4e7276e3eb4b8",
-      "title": "혹한기 벤처투자, 연말엔 '시드 스타트업'에 쏠렸다",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEUS11Q05PcFlnT3ZDQVpKQUpMc2x0eGJqcWhBeDVhbFRSTVlVQTRNdkY5X2xIbklfWHU1bDJqSVU3RjF4OFFTeHJZY21Ba1BqR3p6ZXZUUHpsd0E2VWhTRUFTMW0teXh1?oc=5",
-      "source": "동행일보",
-      "published_at": "2026-12-19T13:37:00+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "4c3c333db2a926b50d39d94a24b7ff2836257f51",
-      "title": "韓, 美 무역적자 해소에 에너지 구매 확대·반도체 투자 제시",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DMk9EdDhxLWEzdll6Y3F1ZS0yWGRhZ2hsc0VCaHVTZXRNdGVlaG5FQUtCVTY4emZhM28zWk9LckU0aWdIbEk5ZDltLUtTb2tPLXJsc3c2RFZ6dVRmeEdqcGlmRFBFbWVDZ1R3NmZvTjg?oc=5",
-      "source": "연합인포맥스",
-      "published_at": "2026-12-19T13:32:08+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "b972b205b07474b5f8e74a8253c6e7dfcc33291d",
-      "title": "로보티즈 주가 최근 5거래일간 약세 흐름",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rYkpyRmxyRGw4SGlib0t1OFRISnpRSWtyZndJMU90Y0R6LWt0Q3M2ZGthWTFYVmduYVFrUG5iWkNRSFJwNWhRQkE1OHhpUWtrcG9DaHE2RC1DZUNJWkc5cmFwQmxDZUJud1BVOFJ5aDc4QQ?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-19T13:17:05+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "1a24aa7246b856496a9338315c5b83d0c4ba535e",
-      "title": "일본은행 기준금리 1.50%로 인상… 31년 만의 최고치, 엔화는 161엔대",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbnhEZ2xsbUhTdTdtRHc1bjVYMlBNWHpQajFoV3ZJLTZab1JQQ2xUYjNBUUhvTzd6OGJZS05jY2hBMWo0U0EyTURfcEJVNUtOdklDVjR2MmREa0pKbnlCY1ItQ3daUQ?oc=5",
-      "source": "이로운넷",
-      "published_at": "2026-12-19T13:17:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "d2ed2fd9ef27d6e1ad79820589555925c74b04d8",
-      "title": "지니언스 최근 5거래일 주가 변동 현황",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iR3RlbWM2b09OcjFZWXVWSUpFVTZySHU4bWlrdmxMU2didjhrQzRSUmtDcWRpbVVSTlJJVHliTUd6dExqbFVHUDVoM0o5OWxrMk94ZUR0b1NoSENpQW84cXFHZkdHb1RjZ1NVaEQ5RGtLQQ?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-19T13:13:27+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "e17eeee48ee46d09da50ae45049baa22e2c2845b",
-      "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRXhKQklodE9XZGhZNGljS1JlZTVCZFRXZVdoekxTc2NManlrX2JCMVE5YjNoZElhWmxZZnhOVDdGMlJZVllQVWZWY2ZGdDVfQ2RjOUhZVHlXckx2enNwVE1PcUdZZzg?oc=5",
-      "source": "제민일보",
-      "published_at": "2026-12-19T13:05:56+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "72e8d122df0fa11766b91d53325205c2c8b19a4d",
-      "title": "결과로서의 연구, 과정으로서의 연구 — 생성형 AI 시대에 연구를 다시 묻다",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4WGxGN2JVam5hd0Z6X2tkaDF3b0JFRjlnY0sxb3FYVTVIdUNNbWdJVW9KRVlyWEp2ZnlEcFJXVElkMmdOV0lnZkRVZjVBSzNTbThIZkdjdE9fbTd1ZVNtN0xjc3Y0WXRzWXZKUw?oc=5",
-      "source": "대학지성 In&Out",
-      "published_at": "2026-12-19T13:05:13+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "383c267c71820830e0333928839350ea1a63de35",
-      "title": "“금리만 결정하는 줄 알았는데요”…한은, 사상 초유 파업 돌입하면 무슨 일이 일어날까? [Deep Spot]",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GYmNxanZuRW56T20xdGFYNXpPck1RYUhhQWRheUhiTWFMZklUSE1TclRBdVZpMzMtLXF0V2dTTWhPdVE3NFA4Zzdta3VSQXdtYkF0R1p3?oc=5",
-      "source": "헤럴드경제",
-      "published_at": "2026-12-19T13:02:13+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "596104283170635d52b4d4eed3dd9cc4a14d3d4b",
-      "title": "Marc Andreessen, Samsara 주식 2,470만 달러어치 매각",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQTB6M3FvR3IxZzhGZW5HX1l1Nk9hOTBYUGFJQUlLajJYaVdSLVZWV2RoQlByM2ZkYmhuODVKUHNZX25wU1pYdmV0eGlWbmZtb2tMSmhxYmktNXlnX0ZoWklxdlpxQ2YyOVg0c25vTjltZEtJa21WVWVyQQ?oc=5",
-      "source": "Investing.com 한국어",
-      "published_at": "2026-12-19T13:02:00+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "429ef2d9a6f7d093867f5874dbf561918851bcf6",
-      "title": "[지금 노려볼 외교시장은?] 일본 반도체 시장 571억 달러로 급성장…韓 소부장·피지컬 AI 기업에 새 기회",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUU1hkOWsyeDNVODVGZ2FRcngzUVFpazhETW9UNEEyX3U2VG5QVmpVMUFocTd3WVVDTzN0TmZtY2JQaWIyRlhFeUJuUHBXekFpb1FiRG1HdGo1UV9SWEI1VlJCcmhfdWJlNlJZY1ln?oc=5",
-      "source": "코리아포스트 한글판",
-      "published_at": "2026-12-19T13:00:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "5da0cad7cf4f20bbdb97e470e70c75bc5d275a9e",
-      "title": "[이번주생태계] 대국민 AI 서비스 공개‧모창 2라운드 선정",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91U085NlZSTnNUSlJPMDdPdEN2T0Q1WlJpWVh1Umo1V3MtU2E4UWlIVEdfTmFvek1JNHNVRWpTVVMxXzg4dGNsVjhNUTZCcWdiNjN2RWluVQ?oc=5",
-      "source": "스타트업레시피",
-      "published_at": "2026-12-19T12:55:30+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "c4262e30709a2c4d0bee5737cc0457a98a2395b6",
-      "title": "李대통령, 한은에 \"지방이전은 백년대계 ... 금리 결정 독립성 철저 보장\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTTWdlcmVwWFRwWmZQYjNSUnN5YlpoOGJZTmFVTmR1SEZFR2txeWU3eFF6Q0JpTndYajZFNzdpMklRMTMzVHBfTmlZeEFpbXJka1NWck5UYl9lZ19WSGdzcTBQdlJ2WHduNDJr?oc=5",
-      "source": "파이낸셜신문",
-      "published_at": "2026-12-19T12:54:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "d908d32ae203210780be589f6ea8e620d35765db",
-      "title": "미, AI 반도체 우회 공급망 정조준…한국 기업도 블랙리스트",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rdDNHUld6clVMTHViRDlhTHI4cHo1cFlBeFpUYmxlS3dheTNmY2Y5UUF4Tk5RYUVCSmdVOS1IdFA5aE9rQVdwNnVXdmdhcDJDU01wdGxnQWRKN2JZd1dZb3MyR08?oc=5",
-      "source": "포쓰저널",
-      "published_at": "2026-12-19T12:49:59+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "bd9686d535ea79e3889a35f23daa530ccea6a9e4",
-      "title": "앰코테크놀로지코리아, 송도 반도체 테스트동 준공…박찬대 시장 \"반도체 경쟁력 강화 계기\"",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGVTNpc1dhaGVpVmh3NWVtaXBpbXV0blZrN1ZkUHl3amx5LUJXUEVla2RWWVlVMHpXclhwQVVaYlRNRWpjMmprMndxTmRIRTFWcXlyMlA2NnotLTBFZkxxX0tTYWpZU0ZRRGc?oc=5",
-      "source": "컨슈머타임스",
-      "published_at": "2026-12-19T12:44:57+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "bf7c9b6a8b03a4c3a0f4799f4b081d708109535c",
-      "title": "글로벌 긴축시대 왔다…내년도 줄줄이 금리인상 전망",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wNG1TVXBpenlha3ZyZ3plbV9qcE9nUTc2V1hBOFpwalg4VURTVWt3ekVROUhhR1lraUhIWWt3TU5WUDZIa2lmMUhsdnJKbEtIUzcw0gFYQVVfeXFMTmx0UjN5U1hHZzdLY2ZmUjRJeFJkVVcyX2pGNnZnOWxwUEFJVGhCS0JvZUxLQnZfT21tckpRcFpqeklsVFJDM2hneG9MSG5xM3ZIMUxKRHZNLQ?oc=5",
-      "source": "SBS Biz",
-      "published_at": "2026-12-19T12:40:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "19d87a33031c809359a3c46dd4594cd6b8a3da3e",
-      "title": "경기도, 용인 반도체 방류수 세계 최고 수준 관리체계 ‘결실’",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UTGVLSmNvSlRxUDVoT25fT2pWWmlXeHd4RDdxdU9YWW5MWG9QdXdFcDE1VnNyZnk3NTZ3MTZXdThXS1Uwd255cV9YX3JRaTNYRzUwbnQ1UGRXbXpoVW1TeVFOeGw?oc=5",
-      "source": "매일일보",
-      "published_at": "2026-12-19T12:28:58+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "813c6307084c960db2d231ad6549ab0976e0c0ec",
-      "title": "美 AI 인프라 투자에 빚 늘었다…韓 반도체 수출에도 변수",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1xbk1hSDJVLUhrVFJEYnA2NERwMlBJdDVSWFRPTDZLRFRlVGRubkM4b3AzYndJRWFNMERSNXVRU0ZwOVJh?oc=5",
-      "source": "산업일보",
-      "published_at": "2026-12-19T12:14:41+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "c1dbfd296d7a98fb86d6655fbc745a7b4153cb90",
-      "title": "모건스탠리 수석이코노미스트 “반도체 슈퍼사이클, 2028년까지 갈 것”",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZVNDSURXdTBzV0NsRVJ5M01KWC1tNlUxbWhsdG9RUEdfMkFFd1RudVBGekxlX1NLNVJjSV9MOWZwZTlZM01tVm0ySHJBdUpMM1ZGQlJNMlBuZUFLRmFHeGZUSlprWU1CRjM3QmtfdG04NXlz?oc=5",
-      "source": "부산일보",
-      "published_at": "2026-12-19T12:09:48+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "48dd25c58e9340781e17b927699f346de2c92efd",
-      "title": "앰코테크놀로지코리아, 인천 송도에 반도체 테스트동 준공...2027년 양산 목표",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40X2pzeTlZeE53eTh6MmxnV3hBMGdLZ0FGOWd3d1I2Rk56cGszSllkQXQwbGt0MlBmQkdiYmlmdHplOFp4dklWcWdrbHJjSDhncUszRWpKRmRUdDB4VHh6NU5LN011STZuQWUyNE5jSQ?oc=5",
-      "source": "중부일보",
-      "published_at": "2026-12-19T12:06:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "02a61079d95e3eff17fcb17cb33935c3ee28a0de",
-      "title": "된다! AI 만능 엑셀 출간… 프롬프트 54가지·실무 예제 59가지로 엑셀 업무 자동화",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5La1FSdkFwTl9xR3F4MlhXREtKdUFKSDdWYVJUV1MyOE16ZEhETGdMMVhmRk1fM3JyWkt0cW9tbUY4c0J4MGpCRkd3SzVSZ0N0Q2Z3?oc=5",
-      "source": "유스연합",
-      "published_at": "2026-12-19T12:00:59+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "74ca613a4b50bc180f9d1d64fc356f4ca6474e8e",
-      "title": "산타도 등골 휜다…게임기·노트북 덮친 '칩플레이션'",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vUEpJaUdjcUljQ1VVWlVKemNhVEowNmI1R29Qb0NJVmtNSFdYMmo2TEpjNGpXQzhXYnlQcVAtWGg2aFp2SlJLMXB4cUQwMmdSQTEybGlIQXRCMjk2MXhXNWtKVENmN2pB0gFsQVVfeXFMTVJ5OTBiQ2RvekN0eDFNQ1ZkSHBucFNITXE0NE1wUjBReXV2bE5QSktnNEdhdXhxa3BlQzQwZEdCNm02RkN2b0ZULVktdm1UTUlOMzI0YVNLQ0ZRMVNqMVBIQ2t1RXhPeURBSWpX?oc=5",
-      "source": "블로터",
-      "published_at": "2026-12-19T12:00:04+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "dccf6f0e482b8a40fc9d3507716cb6218959d090",
-      "title": "[돈MORE]싼 금리 찾아 변동형 했더니…고정형보다 비싸진 주담대",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16cDRDcXNhVEYxekp3YzJMbEpOMWhZOE9kOGdRYjlEREJFQlZKNlRmXzR3VGxQeXFEVjNPelNmNTVlVWR6NVJXRjhtNTNEbDQzMnNaajNrSVY0RTdFcElwbTB0aDk1dlU0MkpJ?oc=5",
-      "source": "비즈워치",
-      "published_at": "2026-12-19T12:00:03+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "5bf5ebc1d6c7c3f77d52886e7a3d1a26991820cb",
-      "title": "KETI, 변형·가공에 강한 비가시성 워터마크로 'AI 콘텐츠 신뢰성 ↑'",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvU0tNNzcxd3VqcUVjX1NoOEl6STNhX2R1SnhDREJ0TjA5bUVoc0RsTWJvTTA1WTNkSHBtV2NZNXd3elNCWjhsWTBETkJoZw?oc=5",
-      "source": "전자신문",
-      "published_at": "2026-12-19T12:00:00+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "af1465d9934ba9b65c23d233a811b0031ebfbf2e",
-      "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증'",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
-      "source": "이코노미트리뷴",
-      "published_at": "2026-12-19T12:00:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "f50a678e6feae59d296f66f94079f5aaf3047966",
-      "title": "[아듀2026] 삼성·SK·LG의 AI 투자 지도…어디에 돈 썼나",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xc0daN3dzX0JiNnhwZTVFcENOcnhsUmFkWEZQYVp3Q1NSbE5IT2RudGkzUXZqd2ZEeHdidFJtRkVMUGdVcm42el93aVQ1bEJDdERuMENUdjRkUEM5TzBKcW1MUXJQQngwenlHOEZ1NFjSAXRBVV95cUxQdlJobWdneGVBOE9EWnNPdUw1X0RfQ2VneDdEVzRPMXNFejM5ZEdFd21RQkdDMVdGdU5fTE8yU2VfaDA1bXZlcnhPeGlIczA2YUdIZlJ5dGxQaVppWEtoQTNDQjdFcFZyS3NNa1dZTzVCWnNDYw?oc=5",
-      "source": "IT조선",
-      "published_at": "2026-12-19T12:00:00+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "43781d7b25e398b5f7b279b25506cb4e29e8a908",
-      "title": "에코프로, 이차전지 넘어 반도체로...성장축 넓힌다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5feHNiSXJEYXhteVg4YjVQcGtTNnl5bGg0SFJINUV1dXVHdGdFQnhaUFMxVVdUV2x0WXo1QWpkUjRaLWtUVFNYQmtqeXdHbHJZVzF4YndjTEFDZw?oc=5",
-      "source": "경북매일",
-      "published_at": "2026-12-19T11:57:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "ba107305b9896c8812668f756a6adba3b6b8a0c3",
-      "title": "금리 내려 2조弗 아끼겠다는 트럼프…연준 압박 뒤에 숨은 국가채무",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FaUxBcHF4RTNucEVxcVMwMW84QlVSRnFHQ1NOSXVVWmtKQW5hTXV6bmlRRDM5NHJoSWhpSnlRVHczZC1iWnJXdWxqMk9weXZxQldlcldWOTF0dk5yWlNzMFo1SkRna3E0bFJvQ1hlSGU?oc=5",
-      "source": "연합인포맥스",
-      "published_at": "2026-12-19T11:55:34+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "45f39c584c2a0de382de07353f6dd9dcd8c510d4",
-      "title": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QRkwxQkhMZDZpdzNjYllYaXZWb3dJUGFsbmhZa1gwdEJBY1pSd0JQQXRSQXRsU1hvUkREY3NmUVdockZmWWJOTXNHMVpzVW5QQVFNX205NmRnb2FtTGQySDUyMW9OVG8?oc=5",
-      "source": "제민일보",
-      "published_at": "2026-12-19T11:44:05+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "931f3264bf04e709947549f2fbd4a534d1a06554",
-      "title": "美, 주식↔토큰주식 실시간 전환 허용…불리시 내년초부터 24시간 바뀌준다",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUDZjbG5QSGtDZVdtUmpYck02VURBUUpZNlpqdDZWVkppLUNhNzhoWVFKSEdQOHJ0X28wYkhyUVd0R0g5RUJnTEdYeHFhbFNmV2pZX2RlckRLdnROYWk1VGcwTmktdFI0ZXZGUzBuYWs0WTUtZ291cTkzVDdMT3REcQ?oc=5",
-      "source": "이데일리",
-      "published_at": "2026-12-19T11:43:57+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "750a9ca7554788e09267ff8ab7935338b00736f9",
-      "title": "인공지능은 인간의 창의성을 대체할까, 확장할까?…美 스토니브룩대·오픈AI, 공동연구 착수",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81aHRTSGFSZURPTEI5TkF0bnF4Z3Y3d01jVDFUQnNVeFpRYjNyM1lkaHlVWnBFX3dScVJndmNpbVMyR0gtdVFBb1ZYSGdodkdObFMtSEJ1cHpPaXVEdWpYRVhKWXdDMlE?oc=5",
-      "source": "인공지능신문",
-      "published_at": "2026-12-19T11:43:41+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "35cd90566c4bceb89093a1d93c74381174007cb2",
-      "title": "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BQUc4SWZHZE1QRUpXYVJTalp6dHI2bW8zSVE1QkJUWFltNDVqOEdHWlk4MEV6SEl0MDVpb1cyOTVsOFF6SVZoYktLUzV0QQ?oc=5",
-      "source": "전자신문",
-      "published_at": "2026-12-19T11:40:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "a75acb55d4c343225c1c73bd8e9e23db09e43db6",
-      "title": "최근 5거래일 LG씨엔에스 주가 9만원대 등락",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qRGU4YnhrMWRoY19hNFVQNTRBejhZZ2xQRGp2QjQ0Z3BaZVBGbVhhbDFRTmtmOW51LUhHRDRZX1JpOVV4ZDF6R0xncEZUblZGbHlITXZsS1RMUmc0dzdHWmpvWTc2Z1BUOElrWEJxR0hQdw?oc=5",
-      "source": "중앙이코노미뉴스",
-      "published_at": "2026-12-19T11:29:10+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "6ea9b83df88bf3b58bac839f9aa89f3336216789",
-      "title": "청주경실련,반도체 성장 세수 시민들의 삶의 질 개선에 연결돼야!",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LVnUtbXdoNl90ZGRVUlRLWE01NkcxbzRRZlpUakt3SVVXLTl5ZXc4M2NTYXFxWEQzeXVESkJKaUNYQXVxTXJQSkVTNGpzWktTaTd4UkNnbjF4Unc1YU1zZnZkeVJMV01oWkQ5MQ?oc=5",
-      "source": "K-Life TV",
-      "published_at": "2026-12-19T11:23:42+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "b2d4a8e5513487c43011c365dd7c758217cda960",
-      "title": "앰코테크놀로지코리아, 송도에 1조원 반도체 투자…글로벌 R&D 허브 구축",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNUh5RUJ0T1h3bGhyVnljZWh3cV9yUVBaWnkxbUszTFFvUFNkN1dNS2tzSFNNbnBiX1lPXzlxZHVUeVVIOHB4SF9JZGdFWURGTkJzb3VkdlZCUQ?oc=5",
-      "source": "브릿지경제",
-      "published_at": "2026-12-19T11:22:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "a5ee96c6d4b66bfe7047b795ce865b5fdd9dadd3",
-      "title": "캔바 AI, 이미지 한 장에서 영상 편집까지 한곳에",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxVFJxdE1DNWVZSzlzbWRuT3NLNWN0Zzl2Ulh5b2xfY3F3OENkeXpWZ0VqX1ZHbl9TdUV3ejZsQ2FxbWJSa1JDUndR?oc=5",
-      "source": "코인리더스",
-      "published_at": "2026-12-19T11:17:24+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "01a388f27e1b85933b3d0f8ad228b58ddd37ec08",
-      "title": "\"확 넓어진 호남권 반도체 산업단지\"...기존보다 1.75배 확장",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnVmVCWF9WMWdBTkRZSmkwalBaOFVKT2Z0alo4TW4zNEZ1bVF1RUpNQjRWTjdzdnhDcVNJdC1kR1p5dDMzc1ZWM2JyLUN5U3ByR2FuUnBrZnpIR1BDUGc?oc=5",
-      "source": "YTN",
-      "published_at": "2026-12-19T11:17:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "c9b1387f747a51e44d0ee7da9a4eca4dd5bbe8e5",
-      "title": "포토샵 생성형 AI만 끈다…피사체 선택은 그대로",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1RcWNDSTNvMnpFdk81X29HYXdEZkhUUVY5WXdYVXg3RkdlbEdRSHpWQVNqNVVSY3JURFg1UFVLWmlYUU1fckM1ZW1n?oc=5",
-      "source": "코인리더스",
-      "published_at": "2026-12-19T11:16:50+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "6ffe9ed47285d10311c6ea325f46fd7eff3cad4b",
-      "title": "김여정은 부인했지만… 바이낸스 8조 해킹에 등장한 北 ‘가짜 스타트업’",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa29kdlFXZTBOQVZyamVST1NRV09vNGNOSXR6amxSbUlNVGxVMVFsRnplM2w0OVVFRU5PMlNybjdKb2lGMHpZMXVjNExiRXZkVmtSaHMwcXlQRmd1SVFVaTktc2ViNThUbmEtbFdyeldnWkZHZ1RZX1VZTi1YUndGSlJfUGNVRXBzTktIUDNGQ1VRa0t1LXFTTjE2V1lpQdIBsgFBVV95cUxNZkd3MjV6TXdBVjNaNGpsZnpnUk4xbHF3TUxKZVhLUzBsMG5LSEhPSXAydkN4bTVGdklfSHBsczNhRXlqS1p2aDFIMXNsWVVuRkdrQnh1NnVUcGNqdW1RNUNpMkVXNXpkMGduREV3SkNiSXFrT1lJRURUdmlJdkY3VFFSSDQzZnhkV0R6eFk0QldsNWtXQTNUdnlVM282aHMxZUVXczNSODAtRlpzVk5zUDdB?oc=5",
-      "source": "Chosunbiz",
-      "published_at": "2026-12-19T11:12:00+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "b74de11b6216f8c3b43d08af8a25845e95e3d85d",
-      "title": "[시선+]반도체가 끌어올린 '100조 세수'…왜 우리는 여전히 체감하지 못하나",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4N1FmYkladnB2MnduMVNIdVV2bTdZaUFtcUpWWXhSSlJFb2l4NFhEZExCX0Z3RlVMUkJSVTQ0Q0JHbnB4dDB3NWVyVzNxUjUzdElTRkhYWTlUYkJyWV9SWWRWZnZVSlJQcVRaTjJR?oc=5",
-      "source": "비즈니스플러스",
-      "published_at": "2026-12-19T11:11:49+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "f6a2c59b8697eb5ae18b08047aef0bf0e54fa367",
-      "title": "[VC's Pick]글로벌 시장 노리는 '새싹기업'…연말에도 시드 투자 풍년",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMFp6bFpMV0dvZXM0VnlPODB5OWNEcEVTSl9xeTlLUWVjSTY1VGZ6LTRLbTBkOU1IeDVDcmdwd2lVa3VtVjRqeVBhOUxLUHpWS3J2TnNqN1ZQa1FFUy1oODlZcnFkS25VMjBJMThHZ0pTTVBQbzVHQmdTMmd5YlAxWA?oc=5",
-      "source": "이데일리",
-      "published_at": "2026-12-19T11:11:03+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "24f7a5c70ef367c86b508857968896bf4c178a3b",
-      "title": "日 금리 31년 만 최고에도 증시 견조…NISA·기업 개혁이 상승 동력",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LVHRUbU1HWE5Na1VqMndzSkNkUmJJM3hld2hCcGQ3cElTdVVWNUVEVmM1WWJETW92ZXpNMHFHMkw2S1dxSUNpM1p5SVQ5MmRSUnkwRjVoWGVXYUszdHZJ?oc=5",
-      "source": "조세일보",
-      "published_at": "2026-12-19T11:04:29+09:00",
-      "keywords": [
-        "금리",
-        "주식시장"
-      ]
-    },
-    {
-      "id": "cf570a7e98e267200a44b4b5781cac948827b34b",
-      "title": "여주시민, \"여주의 물은 공짜가 아니다\"…반도체 2차 용수 중단 촉구",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DOGhNVER3ZmdtNnVINUQ0QjVzVWt6U3ppR01ZYlI3V2tVMkRZOWMyOG80cVZqTm1QZmZ2SVNTZG5fTVdRY0RvczJGU095TTl0MjczTEN5QlRVRUNPMEt1MzZn?oc=5",
-      "source": "경인미래신문",
-      "published_at": "2026-12-19T11:04:05+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "133124a26d13012a5feb6dc790f34f7c08d6c023",
-      "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByN09qTWs3dmQ4STlpSzNnTmpQVHFMLV9vWE1CTVVYeW1sODVqdmFIMWx3RWNXcVBlRzl6QTFTeU5KcHBuT1dfYlNKUEtBekNQdXJIY1ppX0ZlS2hRaW03QzNWQUI?oc=5",
-      "source": "서울경제TV",
-      "published_at": "2026-12-19T11:04:04+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "e092a35b7cf41a2d6d38fd579de7cd0a0746578e",
-      "title": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzlkSjc2cUx1SnFYeExZUmFqMFpFOW5JYkc3Y0c3Z0VDZDZZXzQ2UTlBSXQwRmQzRXV3LVNYTTJ4UkJEM3RKRGhQTEM1SWx2NElIZWI0WGV6NWhveHhlaGtoRWpoLTJXaE9WYzFiV1pFUDVMcVNab0ZRbm5XM1ZJOA?oc=5",
-      "source": "이데일리",
-      "published_at": "2026-12-19T10:55:02+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "e3023c9811b7a1aba92e7d74e64d7490f13ac198",
-      "title": "한수원, 생성형 AI 플랫폼 '하이누리' 국제표준 인증 획득",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwZ1JuaW9HYTV3Sl92RmVXOERUU09BaUxKNW5kZGEwenpDZ3FQSFREaVBlMHNKSExnNjJrb21YeDRPUlphTTRTTkJPVFVLZzRwbjhhMWZvUGVfMTBzNGNFNHBUMXMxTmRzbS1mTQ?oc=5",
-      "source": "워크투데이",
-      "published_at": "2026-12-19T10:48:36+09:00",
-      "keywords": [
-        "생성형 AI"
-      ]
-    },
-    {
-      "id": "8e63f6ef00bdc61c86449110dbca052635d75923",
-      "title": "인천 송도에 2,600억 투입된 첨단 반도체 테스트 허브 들어서",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxaDYzODFfT0kyNEc2ellYX3J0ckhSMndwVUtJUXdBUDlMUGdoYW80bFl3a2hGSjBmODQtZVA5U2k0U2w0Q3B6eXo1YnZfRmhFajFTazBR?oc=5",
-      "source": "인천타임스",
-      "published_at": "2026-12-19T10:44:48+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "42315dd25aa13e99d0f655d78edcff9f2e0a43b4",
-      "title": "외국인 열흘간 코스피서 13조 매도, 반도체 비우고 바이오 담았다",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zLXdkVTRjTXR3Ny1OVE5DemNUcTZTb2hiR0k0T2V1bHU2V1VudFh3LTJIc2RlUjBfMVctMnFRUEpPS0FELTJPU21lNUoyS1BEM29DdV9hZ9IBXEFVX3lxTE4wRnpVYUZqSUJEMGxrVmNmV0E0eXhrSWxUS2twcDE5V1NHSDZKRjM4WHRBSzRZTlY0S3RvUkw2NS1jWVBSWGFRdkVjQmFvQWpTUmd2NXRRZld1WmFk?oc=5",
-      "source": "기독일보",
-      "published_at": "2026-12-19T10:38:15+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "772a5dc8641e52fa7474616bddade9b9a1447e6a",
-      "title": "일본은행 기준금리 1.5%로 상향…31년 만에 최고 수준",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHU05BdzZ2bUdNQ1RKMlU0amF6UjZiY1BkcGVzcGhvVlFKYWNwb24yTmxLTXk0TjdydkkxNFlaVzd6TV9uczBJMjk3UjB5ank2Rm53TEVCNNIBXEFVX3lxTE5tQzVCUTdFN1dJSXlVOTVwWmVXbzVWLTR3UEM0X1h3d3ZxN1p4T2lqbWM5M044cE1NdXBCZUgtSGhfVHlHUFNqTEJkQnJwYmlGWDI0QTlYMlowWGd5?oc=5",
-      "source": "기독일보",
-      "published_at": "2026-12-19T10:37:16+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "c0c49100d7fedb835b38283ba1e314ff83e15461",
-      "title": "올해 설비투자 14.1% 증가…반도체 투자 확대",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBudW5PU014ak5RNUZsLTFQbnd0amlrc1NMOXd4UGhsT0hBZmJ1YTdwVzlDM05aNTFERmU1ejluSjNEdUtYaUtKS3lIcUNDTE1oVVRteGVkM205RUxrUXRGY0xjNkhnTEw0NTM3LQ?oc=5",
-      "source": "데이터포커스",
-      "published_at": "2026-12-19T10:33:27+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "1b073d7024e98ac63995d333b36e81f0669ea78e",
-      "title": "日 금리 31년 만에 최고…지금 ‘엔테크’ 시작해도 될까 [머니 트레이스]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83S0VseUxFWUZlUVk3MlNMY001bUdrb0ZSQnUzSWRGZHRkcmh3RkNKa1dSWUxvanJaNVJoRG9IaFFDUlBfV1Jra3RIbXQ5Yk5KQ3fSAVNBVV95cUxPYl8zdzllWUtxeDNsZG1aN2FqS1pvdFUtbC1JRkxJTnNDZDNqM3BJUExWTnhkeWNfelNBTkgyd1M5akpITkFxTDNPcVJmSGtVWnVyRQ?oc=5",
-      "source": "서울경제",
-      "published_at": "2026-12-19T10:30:00+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "af67951887490c03aab00e250b923d6db3711655",
-      "title": "역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KQUM4NHdiNDVjNHlPYWppNE55emNDaEN4bjR4RWRWUFBKYzNTbjlfSFJJVnJBWndHQi1nRU52NU04LUdWd0lzMV9ZQzFmU2xRX1E?oc=5",
-      "source": "매일경제",
-      "published_at": "2026-12-19T10:28:14+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "a4cbcec1cbf28797ef2f7b8ac384c86fd43eac4b",
-      "title": "현금 쌓은 삼성, 증자한 인텔…1143조 원 美 반도체 공장, 누구 돈인가",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW1yTFVDd25WMWc2cGRGN1MxdUJ6NW9Hd2VUNkd0bmt1aDZocjVqcUFkbE5fR2JUYXVMMjZQbDNJVFFPcFlwVGo3ZkpTcFlvbXMwMERqVVpTOW9sY3FPVlNlZ0N6T2ZPRzVNdDFyb1NnVE9OaTJMRzk5UFcxaXZzWEJn?oc=5",
-      "source": "글로벌이코노믹",
-      "published_at": "2026-12-19T10:23:05+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "c9cabbc5602e817fd759140469f06c6a3db60e14",
-      "title": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XZlZfV2ZjTWtxQVNxVWxKNDU1eS1KRk9LVHRuZTVJQTdkMU1Qb2E0cFl5WmVjNDVLZ2FzaG80TDBtLUdhNWNuRlMyZw?oc=5",
-      "source": "GeekNews",
-      "published_at": "2026-12-19T10:20:02+09:00",
-      "keywords": [
-        "스타트업"
-      ]
-    },
-    {
-      "id": "b70234bafd3fc999d617d17b3c5a3b9386301b5d",
-      "title": "박찬대 시장 “반도체 산업 도약…적극 뒷받침할 것”",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZUZUVTFhaUctMzF0a2JVUjNXNjh1NTk2bjJvalUzbjVTaXEwNndVNUc2UUlWbVVTTVVLVHBvbDduTUt0NmVrbENOREZ6aUVpSFllblpQQVVDbTJEZ0d6ajZnOGZOcDlBRjNrZlMybXFIazA?oc=5",
-      "source": "동방일보",
-      "published_at": "2026-12-19T10:17:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "4792f212028db6d85e1baca9d8752981e0353f25",
-      "title": "日 금리 1.5%에도 엔캐리 청산 없었다…미일 금리차 여전",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9keXl1LW9sWXVvVFMtLWd5S2RaeGlrOG41V3djYzB2VVV1OW0xcTdtV0dHRjI4SWNaRGNMcUNKSE1YVlBvMmlxNFJVMkppdzRjVVHSAVNBVV95cUxQUmJSQkZQckVBRzU0aDFZSkk1SVRHTk9lZThreTY0WGlWVl9YejJKbDJJR0NlNW9aXzFOUkVlX3NWQWpFM3p1N1VDR0pNelRja1c4UQ?oc=5",
-      "source": "서울경제",
-      "published_at": "2026-12-19T10:12:57+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "388a24eaadeeecfe801190647d67080a790213fa",
-      "title": "[영상] 반도체에 달린 성장률 3.7%…“내년 금리 최소 1번 더 인상”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5icW5GOVRYMERERzltX1gxYlNIRTJLdjI0d3otNk1ZcFplNVM4RGpvclRLQXFScjBsV1E4MjVTX0trUjBwMVZycHFYT3cwZnVNZ3c?oc=5",
-      "source": "서울경제",
-      "published_at": "2026-12-19T10:11:28+09:00",
-      "keywords": [
-        "반도체",
-        "금리"
-      ]
-    },
-    {
-      "id": "c861ff3587ae0fd4afd66552c875fc6da2f6a1ec",
-      "title": "반도체에 달린 성장률 3.7%…“내년 금리 최소 1번 더 인상”",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5icW5GOVRYMERERzltX1gxYlNIRTJLdjI0d3otNk1ZcFplNVM4RGpvclRLQXFScjBsV1E4MjVTX0trUjBwMVZycHFYT3cwZnVNZ3fSAVNBVV95cUxPZTExUGhoY2J0TjA4S2s4czJFVGVoRWhXTkdjU3NmRWpHNUhudjdSX29oM2hyYlJ6TG51cXBDSXByU0lObmdvSExUT185SFZwRnhUTQ?oc=5",
-      "source": "서울경제",
-      "published_at": "2026-12-19T10:11:28+09:00",
-      "keywords": [
-        "반도체",
-        "금리"
-      ]
-    },
-    {
-      "id": "4c152dd04d3521907abe2fd2e9d6e71e2c49b765",
-      "title": "앰코, 송도에 AI 반도체 테스트 거점 구축…2027년 양산 목표",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pb1RXVGlIWktFTURUWUctaTBKUG5wSEJHbjkzYm1VbWVOaHFvbnNVNVdIOXU0eHFaQXZtMW9qNVNNMU44dXVKNWg2MFBENlVUZzJmM2gxUEh3MHM4UHNlbVI2Qnp4WndL?oc=5",
-      "source": "녹색경제신문",
-      "published_at": "2026-12-19T10:08:09+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "5450b6e44af67825740e7919f441d7f9893c2bd3",
-      "title": "미중 반도체 갈등 완화에 뉴욕증시 상승, 앤트로픽 사상 첫 2조달러 돌파",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WeEZwRjlmeVd0TlNwQmJIaVBtZ0pTNVRBQmJZdjdSbXU1VEY1VTJZeHl4TWk4M3pSYWdjRGNqa0hyaXp3c2JPYWd4ejhjcl9LQ0VxMWo3ckVXSkV6NV9tZ3RR?oc=5",
-      "source": "이코노미스트",
-      "published_at": "2026-12-19T10:04:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "fc68eb31176e512c91d385f04a43a6a26c93d4b2",
-      "title": "추미애 지사, 반도체 방류수 갈등 중재…통했다",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iWWRTbmhXYmRhbnYzem5iQVZja3MxVDNVVGhVV3d0WjRoalZFSEJHY0tPRTJEeWY2LTlTNHhyUnpLM1p4eVNSOWxHUThKRFBwZmd4Vm1YTU9qUEtJek1RQW1acmRhYUV2STNJdHZMWVJTcjQ?oc=5",
-      "source": "동방일보",
-      "published_at": "2026-12-19T10:03:40+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "b5fea62355fcd733faba84041c1ffdaac68af416",
-      "title": "[마켓펄스] ‘2조달러’ 시대 연 앤트로픽…산타랠리 신호탄 쏘나",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50T2l1NEJfYkYyNDhib1lDWFBteG1objY5Zkt0SVZ5UnZySGVYSl9IeWtOeWh2NzR2RGJVSW5DTVhxOHBqazg4UW5lY0Y0WFRzMzZLdnJJZ1dFVjJvQjVLeDU1Q2NCV3doOE1r0gFvQVVfeXFMUGg5TVV6Ml9ndFc3Uk5wcUxRUzJLMWJEYTdVajFRQ0Z3ZjFLRkg4ak9KdVJMV1BQTFIyQjluQ2NUdGNZUWJOaE01NjBEdmU4NkdlNnc1dU1IU29lZUV6QkVjUjVScVN5dDRTWEFDMnNB?oc=5",
-      "source": "투데이신문",
-      "published_at": "2026-12-19T10:02:11+09:00",
-      "keywords": [
-        "주식시장"
-      ]
-    },
-    {
-      "id": "788b7e823588d1a6b0a30a66848c3b0a2d5171aa",
-      "title": "일본은행, 기준금리 1.25%→1.5% 인상… \"앞으로도 정책금리 올리겠다\"",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lb1I1RTlWZWV6a0g3d2tmQlhERXViV29UUFZKLVBxQXYyeHZBYk9xTWp2bjU3dnRMazBkc0c3ekhpRkYtdGVHaTROODFoNV8taHFpSWFITzJ5bW1oTWNFaE83aXZ4b01jOERPRDFvMGNyUQ?oc=5",
-      "source": "https://www.newscenterkorea.com/",
-      "published_at": "2026-12-19T10:01:20+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "386219754b4803e108ed8b759ac0f46a681b1779",
-      "title": "중국 저가 공세 꺾일까…美 '반도체 3법'과 韓 기업의 생존 전략",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMUdQWXVGTjktbUJqa2dpMmxoOTJEQnc2dkFQOEdUVmVXODRaam9ISzZibHRWS1ZwdFVjY0IwZ3FwUS01MWJ6UkZvZWhsdXVEZVRaZmdvYUFsSjQtWEdNc9IBeEFVX3lxTE9XaHpYbUZ1eDRnZmttZ1ZvdnAxWTFmMWlaUUVTNFY5UHVsbTJZeHZiQzlVRWV4ejJlY0xKdG9FMUNDVEhqdUtIbWZRR0ZBVXM5SGczM0FFYllKLXIzSllEN3MxYzd4Vk5ybk5NcTNpSVZmeTZjWkFpUw?oc=5",
-      "source": "뉴시스",
-      "published_at": "2026-12-19T10:00:00+09:00",
-      "keywords": [
-        "반도체"
-      ]
-    },
-    {
-      "id": "3b25dcc0207c44acb880568de3eb374f88cbf0d4",
-      "title": "금리 노선 다른 쿡 연준 이사 정조준…트럼프 \"해임하고 싶다\"",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLVWNjWnpYQU9QZ21JanZwRE95eWxOUFE4UVh1WFFRZHhxUmR1cUZhX0NxYU9ZUEQzUTdHZG1GVkFLZzRRSVAtaEN5ZURQYXpWUjk5ckZSdERKMjdFTTNR?oc=5",
-      "source": "조세일보",
-      "published_at": "2026-12-19T09:56:18+09:00",
-      "keywords": [
-        "금리"
-      ]
-    },
-    {
-      "id": "e6e0f56096e911283d429d88baa1a72d62503560",
-      "title": "엔비디아, 中 반도체 우회 이용 차단…최종 고객 추적",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUDRTT04xTlo5NTVpNFc4VDBIOVFkVnlLZG1WVnZYbk1Fa3RDWUpReXpUWG9ZaVdnZGYxaDA3TlBWX005R0paZTJzQlFnNkxPQ0tsanYyWDY4T1VYS2ZSYjQ4dThCVFN1cXNnaQ?oc=5",
-      "source": "스페셜경제",
-      "published_at": "2026-12-19T09:51:07+09:00",
       "keywords": [
         "반도체"
       ]
